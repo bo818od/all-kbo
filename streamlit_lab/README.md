@@ -8,7 +8,7 @@
 저장소 루트에서 업데이트한 뒤 실행합니다. 이미 가상환경이 있으면 설치/생성은 생략하세요.
 
 ```powershell
-git pull origin master
+git pull origin main
 cd streamlit_lab
 .\venv\Scripts\python.exe -X utf8 -m streamlit run app.py
 ```
@@ -27,11 +27,11 @@ if (!(Test-Path .env)) { Copy-Item .env.example .env }
 클라우드:
 
 ```bash
-cd /workspace/ai_pjt_2_kboagain/streamlit_lab
-/workspace/.venvs/kbo/bin/python -m streamlit run app.py
+cd streamlit_lab
+python -m streamlit run app.py
 ```
 
-CSV·캐시·통산·수상 자료가 함께 제공되어 별도 수집이나 LLM 키 없이 목록·검색·숫자조회·빙고를 실행할 수 있습니다. 외부 사진은 네트워크가 필요하며 없는 사진은 만들지 않습니다. RAG 생성에만 GMS/OpenAI 키가 필요합니다.
+CSV·캐시·통산·수상 자료가 함께 제공되어 별도 수집이나 LLM 키 없이 목록·검색·숫자조회·빙고를 실행할 수 있습니다. 외부 사진은 네트워크가 필요하며 없는 사진은 만들지 않습니다. RAG 생성에만 OpenAI 키가 필요합니다.
 
 ## 팀 → 선수 → 기록
 
@@ -252,7 +252,7 @@ python -X utf8 build_grid_cache.py
 
 ```bash
 git restore -- data/grid_cache.json
-git pull origin master
+git pull origin main
 python -X utf8 -m streamlit run app.py
 ```
 

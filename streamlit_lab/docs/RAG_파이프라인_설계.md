@@ -28,7 +28,7 @@ flowchart TD
 
 - `player_meta_<backend hash>`: 선수당 1건. Chroma ID는 원본 `player_id` 그대로. 여러 시즌·팀 행을 한 텍스트에 포함. `player_id`, `name`, `source_type`, `url` 메타데이터. CSV 재색인은 upsert하고 삭제된 선수의 오래된 문서는 제거한다.
 - `player_docs_<player hash>_<backend hash>`: 선수별 외부 문서 컬렉션. ID는 `player_id:page_id:chunk_index`. 제목·원문 URL·문서 ID·선수 ID·검색어·수집일·라이선스 안내·출처 유형을 보존한다. 선수 간 같은 위키문서를 수집해도 덮어쓰지 않는다.
-- OpenAI/GMS `text-embedding-3-small` 모드는 의미 임베딩. 기본 로컬 모드는 1024차원 문자 2~4-gram 해싱 및 L2 정규화이며 어휘 유사도 검증용이다. 한국어 의미 검색 성능을 보장하지 않는다. 백엔드를 변경하면 새 컬렉션을 색인하며 기존 벡터를 혼합하지 않는다.
+- OpenAI/OpenAI API `text-embedding-3-small` 모드는 의미 임베딩. 기본 로컬 모드는 1024차원 문자 2~4-gram 해싱 및 L2 정규화이며 어휘 유사도 검증용이다. 한국어 의미 검색 성능을 보장하지 않는다. 백엔드를 변경하면 새 컬렉션을 색인하며 기존 벡터를 혼합하지 않는다.
 
 ## 항목 텍스트·청킹
 
