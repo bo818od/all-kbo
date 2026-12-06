@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "modes": [
+    {
+      "difficulty": "쉬움",
+      "conditions": [
+        "KIA 소속 경험",
+        "통산 타율 0.250 이상",
+        "올스타 선정·참여 · 확보 명단 1회 이상",
+        "마지막 포지션 · 내야수",
+        "NC 소속 경험",
+        "통산 100 홈런 이상"
+      ],
+      "candidate_counts": [
+        21,
+        73,
+        33,
+        22,
+        45,
+        42,
+        26,
+        109,
+        89
+      ],
+      "answer": "KBO-50600",
+      "answer_position": "내야수",
+      "source_notice_visible": true
+    },
+    {
+      "difficulty": "보통",
+      "conditions": [
+        "NC 소속 경험",
+        "통산 500 경기 이상",
+        "KT 소속 경험",
+        "통산 승률 0.550 이상",
+        "마지막 포지션 · 외야수",
+        "올스타 선정·참여 · 확보 명단 3회 이상"
+      ],
+      "candidate_counts": [
+        35,
+        16,
+        26,
+        12,
+        34,
+        16,
+        13,
+        89,
+        13
+      ],
+      "answer": "KBO-50996",
+      "answer_position": "외야수",
+      "source_notice_visible": true
+    },
+    {
+      "difficulty": "어려움",
+      "conditions": [
+        "한화 소속 경험",
+        "KT 소속 경험",
+        "통산 타율 0.310 이상",
+        "마지막 포지션 · 포수",
+        "MVP 1회 이상",
+        "통산 2,000 안타 이상"
+      ],
+      "candidate_counts": [
+        5,
+        5,
+        2,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "answer": "KBO-51762",
+      "answer_position": "포수",
+      "source_notice_visible": true
+    }
+  ],
+  "mobile_overflow": false,
+  "console_errors": []
+}

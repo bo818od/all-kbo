@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "seed_count": 100,
+  "difficulty": "어려움",
+  "handed_conditions": {
+    "bats_throws": 73,
+    "bats": 5,
+    "throws": 3
+  },
+  "numeric_operator": "le",
+  "missing_upper_bound_eligible": false
+}

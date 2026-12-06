@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "searches": [
+    "우투좌타 선수",
+    "좌투 투수"
+  ],
+  "conditions": [
+    "순천효천고등학교 출신",
+    "통산 1,000 타점 이상",
+    "통산 300 홈런 이상",
+    "LG 소속 경험",
+    "키움 소속 경험",
+    "우투좌타"
+  ],
+  "combined_answer_submitted": "KBO-60768",
+  "numeric_operator": "ge",
+  "minimum_candidates": 2,
+  "maximum_candidates": 5,
+  "mobile_overflow": false,
+  "console_errors": [],
+  "draft_conditions_excluded": true,
+  "levels": [
+    {
+      "difficulty": "쉬움",
+      "minimum_candidates": 20,
+      "maximum_candidates": null,
+      "observed_cell_counts": [
+        20,
+        57,
+        24,
+        40,
+        98,
+        148,
+        21,
+        43,
+        92
+      ]
+    },
+    {
+      "difficulty": "보통",
+      "minimum_candidates": 10,
+      "maximum_candidates": null,
+      "observed_cell_counts": [
+        42,
+        17,
+        55,
+        159,
+        92,
+        28,
+        67,
+        42,
+        36
+      ]
+    },
+    {
+      "difficulty": "어려움",
+      "minimum_candidates": 2,
+      "maximum_candidates": 5,
+      "observed_cell_counts": [
+        2,
+        2,
+        3,
+        2,
+        4,
+        2,
+        3,
+        2,
+        5
+      ]
+    }
+  ]
+}

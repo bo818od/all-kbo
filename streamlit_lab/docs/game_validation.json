@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "version": 22,
+  "data_hash": "4b6a4a586c0d3d4e71a12e04f72b15e4d2097ab424e116a752d2b20a628a99d6",
+  "numeric_operator": "ge",
+  "unlimited_attempts": true,
+  "wrong_penalty": 10,
+  "draft_excluded": true,
+  "high_school_excluded": true,
+  "latest_position_source": "last_confirmed_year",
+  "modes": [
+    {
+      "difficulty": "쉬움",
+      "minimum_candidates": 20,
+      "maximum_candidates": null,
+      "solved": 9,
+      "conditions": [
+        "우투우타",
+        "롯데 소속 경험",
+        "마지막 포지션 · 투수",
+        "통산 30 홀드 이상",
+        "한화 소속 경험",
+        "통산 500 탈삼진 이상"
+      ],
+      "candidate_counts": [
+        34,
+        46,
+        31,
+        31,
+        40,
+        43,
+        48,
+        38,
+        44
+      ]
+    },
+    {
+      "difficulty": "보통",
+      "minimum_candidates": 10,
+      "maximum_candidates": null,
+      "solved": 9,
+      "conditions": [
+        "우투우타",
+        "KT 소속 경험",
+        "마지막 포지션 · 투수",
+        "통산 승률 0.600 이상",
+        "KIA 소속 경험",
+        "통산 30 홀드 이상"
+      ],
+      "candidate_counts": [
+        34,
+        48,
+        34,
+        20,
+        17,
+        17,
+        57,
+        35,
+        48
+      ]
+    },
+    {
+      "difficulty": "어려움",
+      "minimum_candidates": 2,
+      "maximum_candidates": 5,
+      "solved": 9,
+      "conditions": [
+        "KT 소속 경험",
+        "통산 타율 0.310 이상",
+        "SSG 소속 경험",
+        "통산 20 도루 이상",
+        "올스타 선정·참여 · 확보 명단 7회 이상",
+        "마지막 포지션 · 포수"
+      ],
+      "candidate_counts": [
+        3,
+        3,
+        5,
+        4,
+        4,
+        2,
+        5,
+        3,
+        4
+      ]
+    }
+  ]
+}

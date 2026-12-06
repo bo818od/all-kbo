@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "errors": [],
+  "trait_rows": 2457,
+  "trait_players": 1128,
+  "school_rows": 1018,
+  "school_players": 1018,
+  "canonical_school_names": 92,
+  "verified_proof_files": 57,
+  "school_players_with_resolved_names": 967,
+  "bingo_usable_school_players": 0,
+  "ambiguous_school_rows_excluded_from_bingo": 51,
+  "ambiguous_school_names": {
+    "설악고등학교": 3,
+    "성남고등학교": 20,
+    "신흥고등학교": 2,
+    "청원고등학교": 11,
+    "율곡고등학교": 2,
+    "청담고등학교": 1,
+    "성지고등학교": 1,
+    "동성고등학교": 7,
+    "인창고등학교": 3,
+    "신정고등학교": 1
+  },
+  "held_draft_rows": 12,
+  "held_draft_players": 10,
+  "scope": "확보한 원문의 SHA256·고정 ID·중복·학교 약칭 근거·동명 학교 제외 검사. 모든 선수의 실제 학력을 새 공식 전수 수집으로 재확인한 것은 아님. 재지명/동명이인 미확인 값은 보류."
+}

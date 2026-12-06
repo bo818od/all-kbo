@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-23",
+  "ok": true,
+  "full_tests": 146,
+  "full_seconds": 96.37,
+  "final_focused_tests": 13,
+  "final_focused_seconds": 6.4,
+  "players": 3626,
+  "season_rows": 19967,
+  "pitching_season_rows": 7971,
+  "birth_dates": 607,
+  "new_birth_dates": 16,
+  "birth_dates_unavailable": 3019,
+  "birth_2002_search_results": 37,
+  "pitching_leaderboard_rows": 29232,
+  "original_stat_values_preserved": true,
+  "metadata_chroma_count": 3626,
+  "bingo_position_conditions": false,
+  "bingo_hint": "정답 후보 이름, 사용한 선수 제외, 남은 칸 해답 우선",
+  "game_difficulties_completed": 3,
+  "errors": 0
+}

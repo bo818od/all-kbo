@@ -1,0 +1,1450 @@
+{
+  "ok": true,
+  "pairs": 45,
+  "triples": 120,
+  "all_queries": 165,
+  "duplicates": 0,
+  "criteria": "모든 지정 구단 경력의 교집합, 원자료 이력과 선수ID 집합 전체 대조",
+  "results": [
+    {
+      "teams": [
+        "KT",
+        "삼성"
+      ],
+      "players": 14,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "KIA"
+      ],
+      "players": 17,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "LG"
+      ],
+      "players": 23,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "두산"
+      ],
+      "players": 16,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "SSG"
+      ],
+      "players": 28,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "롯데"
+      ],
+      "players": 27,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "NC"
+      ],
+      "players": 17,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "한화"
+      ],
+      "players": 22,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "키움"
+      ],
+      "players": 21,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "KIA"
+      ],
+      "players": 44,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "LG"
+      ],
+      "players": 53,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "두산"
+      ],
+      "players": 49,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "SSG"
+      ],
+      "players": 32,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "롯데"
+      ],
+      "players": 45,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "NC"
+      ],
+      "players": 14,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "한화"
+      ],
+      "players": 52,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "키움"
+      ],
+      "players": 25,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "LG"
+      ],
+      "players": 67,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "두산"
+      ],
+      "players": 46,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "SSG"
+      ],
+      "players": 50,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "롯데"
+      ],
+      "players": 29,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "NC"
+      ],
+      "players": 22,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "한화"
+      ],
+      "players": 53,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "키움"
+      ],
+      "players": 26,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "두산"
+      ],
+      "players": 43,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "SSG"
+      ],
+      "players": 57,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "롯데"
+      ],
+      "players": 37,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "NC"
+      ],
+      "players": 16,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "한화"
+      ],
+      "players": 49,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "키움"
+      ],
+      "players": 31,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "SSG"
+      ],
+      "players": 36,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "롯데"
+      ],
+      "players": 48,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "NC"
+      ],
+      "players": 27,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "한화"
+      ],
+      "players": 40,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "키움"
+      ],
+      "players": 21,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "롯데"
+      ],
+      "players": 35,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "NC"
+      ],
+      "players": 14,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "한화"
+      ],
+      "players": 36,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "키움"
+      ],
+      "players": 25,
+      "ok": true
+    },
+    {
+      "teams": [
+        "롯데",
+        "NC"
+      ],
+      "players": 15,
+      "ok": true
+    },
+    {
+      "teams": [
+        "롯데",
+        "한화"
+      ],
+      "players": 40,
+      "ok": true
+    },
+    {
+      "teams": [
+        "롯데",
+        "키움"
+      ],
+      "players": 24,
+      "ok": true
+    },
+    {
+      "teams": [
+        "NC",
+        "한화"
+      ],
+      "players": 9,
+      "ok": true
+    },
+    {
+      "teams": [
+        "NC",
+        "키움"
+      ],
+      "players": 27,
+      "ok": true
+    },
+    {
+      "teams": [
+        "한화",
+        "키움"
+      ],
+      "players": 20,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "삼성",
+        "KIA"
+      ],
+      "players": 0,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "삼성",
+        "LG"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "삼성",
+        "두산"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "삼성",
+        "SSG"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "삼성",
+        "롯데"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "삼성",
+        "NC"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "삼성",
+        "한화"
+      ],
+      "players": 0,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "삼성",
+        "키움"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "KIA",
+        "LG"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "KIA",
+        "두산"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "KIA",
+        "SSG"
+      ],
+      "players": 6,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "KIA",
+        "롯데"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "KIA",
+        "NC"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "KIA",
+        "한화"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "KIA",
+        "키움"
+      ],
+      "players": 0,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "LG",
+        "두산"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "LG",
+        "SSG"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "LG",
+        "롯데"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "LG",
+        "NC"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "LG",
+        "한화"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "LG",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "두산",
+        "SSG"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "두산",
+        "롯데"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "두산",
+        "NC"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "두산",
+        "한화"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "두산",
+        "키움"
+      ],
+      "players": 6,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "SSG",
+        "롯데"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "SSG",
+        "NC"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "SSG",
+        "한화"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "SSG",
+        "키움"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "롯데",
+        "NC"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "롯데",
+        "한화"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "롯데",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "NC",
+        "한화"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "NC",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KT",
+        "한화",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "KIA",
+        "LG"
+      ],
+      "players": 9,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "KIA",
+        "두산"
+      ],
+      "players": 6,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "KIA",
+        "SSG"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "KIA",
+        "롯데"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "KIA",
+        "NC"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "KIA",
+        "한화"
+      ],
+      "players": 10,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "KIA",
+        "키움"
+      ],
+      "players": 0,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "LG",
+        "두산"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "LG",
+        "SSG"
+      ],
+      "players": 7,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "LG",
+        "롯데"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "LG",
+        "NC"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "LG",
+        "한화"
+      ],
+      "players": 9,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "LG",
+        "키움"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "두산",
+        "SSG"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "두산",
+        "롯데"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "두산",
+        "NC"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "두산",
+        "한화"
+      ],
+      "players": 9,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "두산",
+        "키움"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "SSG",
+        "롯데"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "SSG",
+        "NC"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "SSG",
+        "한화"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "SSG",
+        "키움"
+      ],
+      "players": 6,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "롯데",
+        "NC"
+      ],
+      "players": 0,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "롯데",
+        "한화"
+      ],
+      "players": 6,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "롯데",
+        "키움"
+      ],
+      "players": 6,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "NC",
+        "한화"
+      ],
+      "players": 0,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "NC",
+        "키움"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "삼성",
+        "한화",
+        "키움"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "LG",
+        "두산"
+      ],
+      "players": 10,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "LG",
+        "SSG"
+      ],
+      "players": 14,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "LG",
+        "롯데"
+      ],
+      "players": 7,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "LG",
+        "NC"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "LG",
+        "한화"
+      ],
+      "players": 11,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "LG",
+        "키움"
+      ],
+      "players": 7,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "두산",
+        "SSG"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "두산",
+        "롯데"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "두산",
+        "NC"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "두산",
+        "한화"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "두산",
+        "키움"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "SSG",
+        "롯데"
+      ],
+      "players": 7,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "SSG",
+        "NC"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "SSG",
+        "한화"
+      ],
+      "players": 11,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "SSG",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "롯데",
+        "NC"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "롯데",
+        "한화"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "롯데",
+        "키움"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "NC",
+        "한화"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "NC",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "KIA",
+        "한화",
+        "키움"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "두산",
+        "SSG"
+      ],
+      "players": 7,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "두산",
+        "롯데"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "두산",
+        "NC"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "두산",
+        "한화"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "두산",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "SSG",
+        "롯데"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "SSG",
+        "NC"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "SSG",
+        "한화"
+      ],
+      "players": 9,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "SSG",
+        "키움"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "롯데",
+        "NC"
+      ],
+      "players": 0,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "롯데",
+        "한화"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "롯데",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "NC",
+        "한화"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "NC",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "LG",
+        "한화",
+        "키움"
+      ],
+      "players": 6,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "SSG",
+        "롯데"
+      ],
+      "players": 8,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "SSG",
+        "NC"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "SSG",
+        "한화"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "SSG",
+        "키움"
+      ],
+      "players": 5,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "롯데",
+        "NC"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "롯데",
+        "한화"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "롯데",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "NC",
+        "한화"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "NC",
+        "키움"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "두산",
+        "한화",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "롯데",
+        "NC"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "롯데",
+        "한화"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "롯데",
+        "키움"
+      ],
+      "players": 2,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "NC",
+        "한화"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "NC",
+        "키움"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "SSG",
+        "한화",
+        "키움"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "롯데",
+        "NC",
+        "한화"
+      ],
+      "players": 1,
+      "ok": true
+    },
+    {
+      "teams": [
+        "롯데",
+        "NC",
+        "키움"
+      ],
+      "players": 3,
+      "ok": true
+    },
+    {
+      "teams": [
+        "롯데",
+        "한화",
+        "키움"
+      ],
+      "players": 4,
+      "ok": true
+    },
+    {
+      "teams": [
+        "NC",
+        "한화",
+        "키움"
+      ],
+      "players": 0,
+      "ok": true
+    }
+  ]
+}

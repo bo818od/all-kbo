@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "allstar_search_rendered": true,
+  "allstar_answer_submitted": "KBO-61102",
+  "conditions": [
+    "1990년대생",
+    "통산 10 세이브 이상",
+    "LG 소속 경험",
+    "KIA 소속 경험",
+    "통산 승률 0.650 이상",
+    "올스타 선정·참여 3회 이상"
+  ],
+  "single_team_conditions": true,
+  "single_birth_year_conditions": false,
+  "debut_label_visible": true,
+  "mobile_overflow": false,
+  "console_errors": []
+}

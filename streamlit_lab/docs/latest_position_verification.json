@@ -1,0 +1,71 @@
+{
+  "last_playing_season_required": true,
+  "positions_csv_sha256": "5731a804b38db989a3f79ca872f252b5e2ed77b6073574bb8e9d956d44e745b2",
+  "last_source_year_counts": {
+    "2026": 589,
+    "2019": 2,
+    "2014": 1,
+    "2016": 1,
+    "2024": 2,
+    "2020": 1,
+    "2015": 1,
+    "2023": 1,
+    "2007": 1,
+    "2025": 2
+  },
+  "ok": true,
+  "cache_version": 22,
+  "data_hash": "4b6a4a586c0d3d4e71a12e04f72b15e4d2097ab424e116a752d2b20a628a99d6",
+  "scope": "선수별 날짜가 있는 포지션 근거 중 마지막 연도 기준. 마지막 연도 충돌·지명타자·미확인 및 마지막 활동보다 오래된 근거는 제외하며 이전 포지션으로 되돌리지 않음. 실제 마지막 경기 수비를 전수 확정한 자료는 아님.",
+  "last_position_counts": {
+    "내야수": 145,
+    "투수": 301,
+    "외야수": 113,
+    "포수": 42
+  },
+  "players_with_latest_position": 601,
+  "players_without_latest_position": 3025,
+  "profiles_sha256": "e7921f485cf20673b447a211e16254272cf3bb23efbfe8f8e31372d8788b19fd",
+  "school_and_draft_excluded": true,
+  "school_data_players_preserved": 1018,
+  "modes": [
+    {
+      "difficulty": "쉬움",
+      "minimum_candidates": 20,
+      "maximum_candidates": null,
+      "seeds": 100,
+      "observed_minimum": 20,
+      "observed_maximum": 390,
+      "latest_position_boards": {
+        "투수": 31,
+        "내야수": 28
+      }
+    },
+    {
+      "difficulty": "보통",
+      "minimum_candidates": 10,
+      "maximum_candidates": null,
+      "seeds": 100,
+      "observed_minimum": 10,
+      "observed_maximum": 449,
+      "latest_position_boards": {
+        "투수": 13,
+        "내야수": 24,
+        "외야수": 22
+      }
+    },
+    {
+      "difficulty": "어려움",
+      "minimum_candidates": 2,
+      "maximum_candidates": 5,
+      "seeds": 100,
+      "observed_minimum": 2,
+      "observed_maximum": 5,
+      "latest_position_boards": {
+        "포수": 53,
+        "내야수": 3,
+        "외야수": 8
+      }
+    }
+  ]
+}

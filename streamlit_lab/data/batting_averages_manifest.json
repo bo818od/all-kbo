@@ -1,0 +1,8 @@
+{
+  "rows": 2042,
+  "minimum_at_bats": null,
+  "csv_sha256": "afe285551184519bcdf65bdd3f950f3f6b4bc76f72bdbf915dd9d7d543f3d97d",
+  "calculation": "통산 안타 합계 / 통산 타수 합계. 타수 제한 없음. 빙고 조건은 반올림 전 비율로 판정",
+  "missing": "안타/타수 누락 또는 범위가 불명확한 이적 시즌은 추정하지 않고 제외",
+  "scope": "확보된 KBO 정규시즌 원기록 기준"
+}

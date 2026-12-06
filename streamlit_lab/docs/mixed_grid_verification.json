@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "automated_tests": 160,
+  "final_ui_tests": 18,
+  "multi_team_combinations": 165,
+  "original_csv_rows_preserved": 19967,
+  "original_csv_values_unchanged": true,
+  "only_new_raw_column": "WPCT",
+  "awards": 523,
+  "rookie_awards": 43,
+  "rookie_years": "1983–2025",
+  "minimum_candidates": {
+    "쉬움": 30,
+    "보통": 15,
+    "어려움": 5
+  },
+  "career_avg_minimum_at_bats": null,
+  "data_hash": "e22471715243c07d974a0a579f1f63ba711e7ace05f40efac0c4b33aa4cb6033"
+}

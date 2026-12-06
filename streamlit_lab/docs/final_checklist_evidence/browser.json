@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "live_rag_ui_seconds": 8.256,
+  "live_citation_types": [
+    "선수 메타데이터",
+    "위키백과"
+  ],
+  "unknown_no_hallucination": true,
+  "conversations_A_B_A": [
+    4,
+    2,
+    4
+  ],
+  "empty_index_notice": true,
+  "no_key_notice": true,
+  "zero_citations_notice": true,
+  "no_traceback": true,
+  "console_errors": []
+}

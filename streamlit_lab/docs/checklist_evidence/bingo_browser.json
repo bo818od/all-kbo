@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "searches": [
+    "우투좌타 선수",
+    "좌투 투수"
+  ],
+  "conditions": [
+    "NC 소속 경험",
+    "한화 소속 경험",
+    "통산 타율 0.310 이상",
+    "올스타 선정·참여 · 확보 명단 10회 이상",
+    "통산 300 도루 이상",
+    "우투양타"
+  ],
+  "combined_answer_submitted": "KBO-51907",
+  "numeric_operator": "ge",
+  "maximum_candidates": 3,
+  "mobile_overflow": false,
+  "console_errors": []
+}

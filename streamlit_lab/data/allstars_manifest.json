@@ -1,0 +1,252 @@
+{
+  "rows": 1002,
+  "players": 464,
+  "selection_rows": 961,
+  "mvp_rows": 41,
+  "unmatched_excluded": 12,
+  "selection_seasons": [
+    "1982",
+    "1984",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2022",
+    "2023",
+    "2024"
+  ],
+  "mvp_seasons": [
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "sources": [
+    {
+      "title": "1982년 한국프로야구 올스타전",
+      "revision": 39210277,
+      "sha256": "634d49f18f26f1286f3fa87ff8a1123143fb333fae216c24b27e6037d893a42f",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=39210277",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "1984년 한국프로야구 올스타전",
+      "revision": 39281992,
+      "sha256": "08f4eaef7623cde5c3fca36ec713baced7438545f5c4e3c3ddd8aaf6c10ff152",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=39281992",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "1994년 한국프로야구 올스타전",
+      "revision": 41075475,
+      "sha256": "d852f5599863b25519941a430db109c6615087359e2d27d225712d945141da39",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41075475",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2003년 한국프로야구 올스타전",
+      "revision": 39272780,
+      "sha256": "5dd5930571152141b4fc915881fab8675b6881ae800360232d7f56973ab60e6c",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=39272780",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2004년 한국프로야구 올스타전",
+      "revision": 41510347,
+      "sha256": "921977738b56e1c693099c9d8d4da0d602ec052e3e0519fdc2f460d83ad48eee",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41510347",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2005년 한국프로야구 올스타전",
+      "revision": 41840464,
+      "sha256": "be70709b88a646fa82a62ea56a461a90b5793f39b707a16c1cf94b73afd3256f",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41840464",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2006년 한국프로야구 올스타전",
+      "revision": 39248739,
+      "sha256": "8e7255f81624b033b778607d6b6fa8d19cc96e97e681a272eef94880147e1199",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=39248739",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2007년 한국프로야구 올스타전",
+      "revision": 41192068,
+      "sha256": "ea6e1d1001c8d338a07a6914e81845035389d5163bea4f7dc799d747024b7377",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41192068",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2008년 한국프로야구 올스타전",
+      "revision": 39090274,
+      "sha256": "96c25996a02ba0ba4149e96975273f1e3c9c2e86718f80c8ba0f95e045ad7008",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=39090274",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2009년 한국프로야구 올스타전",
+      "revision": 42522402,
+      "sha256": "c73d5d5e3d79c01ca8a43a510a859914ff629c3c9c61168a3d5f9ddd273d8f2e",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42522402",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2010년 한국프로야구 올스타전",
+      "revision": 41169622,
+      "sha256": "430fb10de2aed1362c81c5f22baff53e8d67ab9a0fe1468e8e73e6a6e2635f20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41169622",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2011년 한국프로야구 올스타전",
+      "revision": 39197100,
+      "sha256": "6dd1b025d3a6804613e8aa53aadd9d80294cca5728dc837b313c330f41008fd7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=39197100",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2012년 한국프로야구 올스타전",
+      "revision": 39240267,
+      "sha256": "3ede8f5b0ffce5c127fc9ca4f6e831ed21b1086b211bee9f5b4b099dacf1627e",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=39240267",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2013년 한국프로야구 올스타전",
+      "revision": 41481875,
+      "sha256": "61d7b91b572b3e3db66913867bc3ef28e08f31dd38abc5375b31a811c503153e",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41481875",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2014년 한국프로야구 올스타전",
+      "revision": 40338295,
+      "sha256": "29f5a389435616cfe5dad81c1a304e0f5e96d0533d101ceda2abc6390593dfbb",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=40338295",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2015년 KBO 올스타전",
+      "revision": 40839427,
+      "sha256": "6741036ad5e96886803a127ee19d73c987f1a23f7980aea38d696d745d4e0864",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=40839427",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2016년 KBO 올스타전",
+      "revision": 42387081,
+      "sha256": "606440f592f398fdb849ce53b36b0788992b9d6451108879092aff0ad89eaec9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42387081",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2017년 KBO 올스타전",
+      "revision": 41075102,
+      "sha256": "6078345c4abf429068cd457c90f6e8c65c3d0b9cf665a191f4162cd658645432",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41075102",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2018년 KBO 올스타전",
+      "revision": 42668394,
+      "sha256": "025090a4ba8e6ddc303ef6834d627637752a8df7600685b2583ebe90b09ac817",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42668394",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2019년 KBO 올스타전",
+      "revision": 41509156,
+      "sha256": "9cd4e9497abbcc62bbb2a4094a1b358cad6de15297ab4d960746c90f648a530c",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41509156",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2021년 KBO 올스타전",
+      "revision": 39642550,
+      "sha256": "0ffc20cdabbb8ec92c3429a105bcdb1bcff75a450e45146bf986edbe8a3126c3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=39642550",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2022년 KBO 올스타전",
+      "revision": 41076159,
+      "sha256": "b1ac9c005105226dd3508d63f1d0b3fc2bc72e8fde3454ffb831126797bc1c31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41076159",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2023년 KBO 올스타전",
+      "revision": 41171624,
+      "sha256": "01eb804a532443034376cb5062842b357f4acfb2c4220539f48c12abee7e8f5e",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41171624",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2024년 KBO 올스타전",
+      "revision": 41076440,
+      "sha256": "8c8f9c77e01867cc6c4b49bc3c6d2ecadd26225f980a3909a947e92e560c0053",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41076440",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "KBO 올스타전",
+      "revision": 42140266,
+      "sha256": "43fca9ae792807ad6331833b6e57a85833248e62be4e692232f7135d0c99c90e",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42140266",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    }
+  ],
+  "scope": "확보한 연도별 1군 올스타 최종 명단과 미스터 올스타 절. 선정은 실제 출전/타석을 뜻하지 않으며, 미확보 연도는 미선정으로 단정하지 않음. MVP는 그 해 올스타 참여 근거로도 사용."
+}

@@ -1,0 +1,200 @@
+{
+  "source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
+  "scope": "KBO 정규시즌 포지션별 수비 출장 경기 수(G). 타격 G·선발 GS·수비이닝을 대신 사용하지 않음.",
+  "requested_years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "complete_years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "errors": [],
+  "rows": 18896,
+  "players": 2603,
+  "csv_sha256": "fb2e9816a9e09f14719f5f1ce3f983d897db504a1a6f24b7b3f2350d7d12f1fd",
+  "pages": 645,
+  "collected_at": "2026-10-23T06:25:53.043212+00:00",
+  "request_interval_seconds": 0.8,
+  "max_workers": 2,
+  "seasons": [
+    {
+      "year": 2001,
+      "page_count": 20,
+      "rows": 585
+    },
+    {
+      "year": 2002,
+      "page_count": 20,
+      "rows": 570
+    },
+    {
+      "year": 2003,
+      "page_count": 20,
+      "rows": 573
+    },
+    {
+      "year": 2004,
+      "page_count": 21,
+      "rows": 624
+    },
+    {
+      "year": 2005,
+      "page_count": 19,
+      "rows": 545
+    },
+    {
+      "year": 2006,
+      "page_count": 19,
+      "rows": 543
+    },
+    {
+      "year": 2007,
+      "page_count": 20,
+      "rows": 576
+    },
+    {
+      "year": 2008,
+      "page_count": 21,
+      "rows": 624
+    },
+    {
+      "year": 2009,
+      "page_count": 21,
+      "rows": 605
+    },
+    {
+      "year": 2010,
+      "page_count": 20,
+      "rows": 599
+    },
+    {
+      "year": 2011,
+      "page_count": 20,
+      "rows": 588
+    },
+    {
+      "year": 2012,
+      "page_count": 22,
+      "rows": 633
+    },
+    {
+      "year": 2013,
+      "page_count": 23,
+      "rows": 675
+    },
+    {
+      "year": 2014,
+      "page_count": 24,
+      "rows": 692
+    },
+    {
+      "year": 2015,
+      "page_count": 29,
+      "rows": 848
+    },
+    {
+      "year": 2016,
+      "page_count": 29,
+      "rows": 861
+    },
+    {
+      "year": 2017,
+      "page_count": 28,
+      "rows": 813
+    },
+    {
+      "year": 2018,
+      "page_count": 28,
+      "rows": 816
+    },
+    {
+      "year": 2019,
+      "page_count": 29,
+      "rows": 864
+    },
+    {
+      "year": 2020,
+      "page_count": 30,
+      "rows": 878
+    },
+    {
+      "year": 2021,
+      "page_count": 31,
+      "rows": 910
+    },
+    {
+      "year": 2022,
+      "page_count": 29,
+      "rows": 860
+    },
+    {
+      "year": 2023,
+      "page_count": 30,
+      "rows": 895
+    },
+    {
+      "year": 2024,
+      "page_count": 31,
+      "rows": 904
+    },
+    {
+      "year": 2025,
+      "page_count": 31,
+      "rows": 925
+    },
+    {
+      "year": 2026,
+      "page_count": 30,
+      "rows": 890
+    }
+  ]
+}

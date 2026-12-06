@@ -1,0 +1,323 @@
+{
+  "supplement_values": 971,
+  "players": 40,
+  "source": "위키백과 KBO 연도별 기록; 핵심 수치/연도/구단 대조, NPB/MLB 제외",
+  "sources": [
+    {
+      "name": "이종범",
+      "player_id": "KBO-93607",
+      "revision": 42421035,
+      "sha256": "24d84a238c843e588f37b70c6875ae46b4e9960c1e6c182001dd789949967c23",
+      "values_added": 0
+    },
+    {
+      "name": "박용택",
+      "player_id": "KBO-72133",
+      "revision": 42485995,
+      "sha256": "44ad93cb4630b3267d8ac9e3becc45d492b97ae9f620f18d410cfb911bfbb416",
+      "values_added": 0
+    },
+    {
+      "name": "이승엽",
+      "player_id": "KBO-95436",
+      "revision": 42656501,
+      "sha256": "f99ee144cf52299d6f7b0a5ca41128eec3713e32d0e06fd4be2bacf01dba3d0a",
+      "values_added": 0
+    },
+    {
+      "name": "양준혁",
+      "player_id": "KBO-93410",
+      "revision": 42394822,
+      "sha256": "d60d1f030dfae93d6f3faa7743f2f330fdea8c15209f8c7d00931c5834c01049",
+      "values_added": 0
+    },
+    {
+      "name": "박경완",
+      "player_id": "KBO-92809",
+      "revision": 42485788,
+      "sha256": "deb855b4bac057fc5e8bd3bb5e891a43d83035634e3e93fc78146229944bf122",
+      "values_added": 0
+    },
+    {
+      "name": "김동수",
+      "player_id": "KBO-90419",
+      "revision": 42484525,
+      "sha256": "935bacbb2e1d1bdfa2e283c129a0002b3523c0206080f4c1b61e6974b4d36a1d",
+      "values_added": 0
+    },
+    {
+      "name": "홍성흔",
+      "player_id": "KBO-99222",
+      "revision": 42110696,
+      "sha256": "7dbbbd1d23d949d26a3983e2c931e4e7c177c4d958babdd2ef2fdd03bec0decc",
+      "values_added": 0
+    },
+    {
+      "name": "박한이",
+      "player_id": "KBO-71432",
+      "revision": 42486254,
+      "sha256": "8bd563096b3cef8514101b69c9202c88fe53822bd5084c127c11ac75daaf1926",
+      "values_added": 0
+    },
+    {
+      "name": "장종훈",
+      "player_id": "KBO-87760",
+      "revision": 42487980,
+      "sha256": "fa35d7049dce4fd8f9248a214e07f4be5b311839ea53e1cfdb418dd53492bc4b",
+      "values_added": 0
+    },
+    {
+      "name": "이대호",
+      "player_id": "KBO-71564",
+      "revision": 42558509,
+      "sha256": "9bdec9ad1a60baf9d2d617ce4db489d2a915904b3b1f340430d91b9950827c6f",
+      "values_added": 0
+    },
+    {
+      "name": "정근우",
+      "player_id": "KBO-75808",
+      "revision": 42399538,
+      "sha256": "e4ece5d2beeee292a803343a23d172e9c91a1efe09e3603e780f6c904a76b3e4",
+      "values_added": 0
+    },
+    {
+      "name": "박해민",
+      "player_id": "KBO-62415",
+      "revision": 42593236,
+      "sha256": "62f4d56620e5fca43614a06dd9821b50e1fc05a49eba8153b0d96b5b16b1b939",
+      "values_added": 0
+    },
+    {
+      "name": "최정",
+      "player_id": "KBO-75847",
+      "revision": 42488622,
+      "sha256": "ba04c3c8e6c6f0f12d7d00538206a257be2d6e8b55f8af8f1e682e5d07133f5f",
+      "values_added": 0
+    },
+    {
+      "name": "강민호",
+      "player_id": "KBO-74540",
+      "revision": 42484232,
+      "sha256": "7735f270ebef7251076e84ac7978b93077f351d93942b236f0582d5068d9bd3b",
+      "values_added": 0
+    },
+    {
+      "name": "양의지",
+      "player_id": "KBO-76232",
+      "revision": 42593294,
+      "sha256": "a1dd6eb6640a972a2b12329d7a57bb9a99f31502296b50c9b959af743de0aded",
+      "values_added": 0
+    },
+    {
+      "name": "손아섭",
+      "player_id": "KBO-77532",
+      "revision": 42684207,
+      "sha256": "7a51381856bab60da3edbccb9d58efdf1f180b552a56db375ec7b0519990ddfa",
+      "values_added": 0
+    },
+    {
+      "name": "정수빈",
+      "player_id": "KBO-79231",
+      "revision": 42684398,
+      "sha256": "08b69f0f10fb17a10b0ec9341e71e3244b1d03c52156dc6863f6ad1ff0cda54f",
+      "values_added": 0
+    },
+    {
+      "name": "황재균",
+      "player_id": "KBO-76313",
+      "revision": 42488826,
+      "sha256": "fb4928557adbd6881b83fef872d5345d1689ac13abb82dac90795a178ca09bc6",
+      "values_added": 0
+    },
+    {
+      "name": "안치홍",
+      "player_id": "KBO-79608",
+      "revision": 42667239,
+      "sha256": "90dc193bf59b5332d0b8331df69759e31866f196d8d547b83412621af7a032c1",
+      "values_added": 0
+    },
+    {
+      "name": "서건창",
+      "player_id": "KBO-78168",
+      "revision": 42667236,
+      "sha256": "245f903c753fc44130946e3d0ac957846bd790d74f609af8786b6dc452710282",
+      "values_added": 0
+    },
+    {
+      "name": "김상수",
+      "player_id": "KBO-79402",
+      "revision": 42664354,
+      "sha256": "7fa779505a09f83293d456c4e1b140b467d3fb43ec38ead1cba96248401645e5",
+      "values_added": 0
+    },
+    {
+      "name": "김도영",
+      "player_id": "KBO-52605",
+      "revision": 42673718,
+      "sha256": "f27d91e1e065c09c2fa34219cbd46a7815b99be085420eb111dfe394fe8de45e",
+      "values_added": 0
+    },
+    {
+      "name": "선동열",
+      "player_id": "KBO-85672",
+      "revision": 41510809,
+      "sha256": "98828cce4d1b70c350473058606d2b9bfa6347ca049eeee8011f610eee82ee1c",
+      "values_added": 0
+    },
+    {
+      "name": "양현종",
+      "player_id": "KBO-77637",
+      "revision": 42486797,
+      "sha256": "205d5319cb4ea57df6b5f2a82f04793a978a8fd19b6779363d3df2604f48cad9",
+      "values_added": 0
+    },
+    {
+      "name": "류현진",
+      "player_id": "KBO-76715",
+      "revision": 42686609,
+      "sha256": "b8a0e58b1c144bbb36cd91f20e32c1de285b489b45d5c3470ed4ce2cfb4dc1c7",
+      "values_added": 0
+    },
+    {
+      "name": "오승환",
+      "player_id": "KBO-75421",
+      "revision": 42502934,
+      "sha256": "5a0ab592be676f366d6ea286e62fcb7ee0235b0f30f0f2bc3eb6c74167343778",
+      "values_added": 0
+    },
+    {
+      "name": "임창용",
+      "player_id": "KBO-95657",
+      "revision": 42342144,
+      "sha256": "08499e06f811bb81fce92b6924afa4efc8899f196f29109e3df2a1206a609745",
+      "values_added": 0
+    },
+    {
+      "name": "정우람",
+      "player_id": "KBO-74857",
+      "revision": 42593147,
+      "sha256": "ad16d9c996fba2e2ed729ffc047e1c831dff3e79eb8da2f5943a3e1008af5447",
+      "values_added": 0
+    },
+    {
+      "name": "정민철",
+      "player_id": "KBO-92704",
+      "revision": 42488136,
+      "sha256": "10c461a6edd39478aa323d9cbe7f9038234660c76391a327a3b41e668bfdc615",
+      "values_added": 0
+    }
+  ],
+  "rejected": [
+    {
+      "player_id": "KBO-93607",
+      "season": "2005",
+      "reason": "기존 시즌 핵심수치와 다름: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2004",
+      "reason": "기존 시즌 핵심수치와 다름: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2010",
+      "reason": "기존 시즌 핵심수치와 다름: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1992",
+      "reason": "기존 시즌 핵심수치와 다름: G,AB",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788"
+    },
+    {
+      "name": "정성훈",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "name": "박재홍",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1987",
+      "reason": "기존 시즌 핵심수치와 다름: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1994",
+      "reason": "기존 시즌 핵심수치와 다름: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980"
+    },
+    {
+      "name": "김성한",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "name": "김혜성",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "name": "최형우",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "name": "박병호",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2014",
+      "reason": "기존 시즌 핵심수치와 다름: AB",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2019",
+      "reason": "기존 시즌 핵심수치와 다름: AB",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826"
+    },
+    {
+      "name": "박민우",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2021",
+      "reason": "기존 시즌 핵심수치와 다름: AB",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236"
+    },
+    {
+      "name": "박경수",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2013",
+      "reason": "기존 시즌 핵심수치와 다름: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2016",
+      "reason": "기존 시즌 핵심수치와 다름: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354"
+    },
+    {
+      "name": "송진우",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "name": "김광현",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    },
+    {
+      "name": "장원준",
+      "reason": "범위·핵심수치가 일치하는 KBO 연도 표 없음"
+    }
+  ],
+  "stolen_bases_audit": "data/stolen_bases_audit.json"
+}

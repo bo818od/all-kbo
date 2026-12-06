@@ -1,0 +1,12 @@
+{
+  "data_validation": true,
+  "chroma_documents": 3626,
+  "standings_team_navigation": true,
+  "tokenized_conditions": true,
+  "career_awards_display": true,
+  "hard_game_nine_distinct": true,
+  "in_cell_photos": true,
+  "strikeout_click_position": true,
+  "navigation_preserves_game": true,
+  "real_llm_tested": false
+}

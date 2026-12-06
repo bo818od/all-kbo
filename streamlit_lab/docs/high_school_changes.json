@@ -1,0 +1,782 @@
+{
+  "before_revision": "c963283",
+  "before_school_rows": 1028,
+  "after_school_rows": 1018,
+  "changed_or_held_players": 129,
+  "changes": [
+    {
+      "player_id": "KBO-50054",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-50157",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-50296",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-50650",
+      "before": "부산공고등학교",
+      "after": "부산공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-50705",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-50848",
+      "before": "휘문고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-50904",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-50992",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-51007",
+      "before": "동성고등학교",
+      "after": "광주동성고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-51013",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-51154",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-51307",
+      "before": "동성고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-51665",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-51702",
+      "before": "경기상고등학교",
+      "after": "경기상업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-52701",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-52764",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-53036",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-53300",
+      "before": "선린인고등학교",
+      "after": "선린인터넷고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-53400",
+      "before": "경기상고등학교",
+      "after": "경기상업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-53596",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-55216",
+      "before": "선린인고등학교",
+      "after": "선린인터넷고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-55221",
+      "before": "경기상고등학교",
+      "after": "경기상업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-55377",
+      "before": "경기상고등학교",
+      "after": "경기상업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-55382",
+      "before": "경기상고등학교",
+      "after": "경기상업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-55397",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-55435",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-55767",
+      "before": "경기상고등학교",
+      "after": "경기상업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-55926",
+      "before": "부산공고등학교",
+      "after": "부산공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-60255",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-60339",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-60634",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-60768",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-60841",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-61360",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-61396",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-61742",
+      "before": "진흥고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-61893",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-62892",
+      "before": "포철공고등학교",
+      "after": "포항제철공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-62921",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-62934",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-62947",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-63765",
+      "before": "울산공고등학교",
+      "after": "울산공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-63905",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-64047",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-64266",
+      "before": "경기고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-64350",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-64468",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-64501",
+      "before": "울산공고등학교",
+      "after": "울산공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-64704",
+      "before": "천안북일고등학교",
+      "after": "북일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-65044",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-65616",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-65653",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-65764",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-65898",
+      "before": "울산공고등학교",
+      "after": "울산공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-65933",
+      "before": "울산공고등학교",
+      "after": "울산공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-65964",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-66039",
+      "before": "포철고등학교",
+      "after": "포항제철고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-66112",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-66557",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-66864",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-66963",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-67048",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-67539",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-67610",
+      "before": "동성고등학교",
+      "after": "광주동성고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-67893",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-68069",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-68529",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-68896",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-68904",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-69113",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-69500",
+      "before": "제물포고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-69703",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-69762",
+      "before": "서울고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-69974",
+      "before": "상원고등학교",
+      "after": "대구상원고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-69995",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-70135",
+      "before": "대구상고등학교",
+      "after": "대구상원고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-70553",
+      "before": "대구상고등학교",
+      "after": "대구상원고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-70615",
+      "before": "대구상고등학교",
+      "after": "대구상원고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-70646",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-71440",
+      "before": "경남상고등학교",
+      "after": "부경고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-71552",
+      "before": "포철공고등학교",
+      "after": "포항제철공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-71610",
+      "before": "경남상고등학교",
+      "after": "부경고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-71815",
+      "before": "광주상고등학교",
+      "after": "광주동성고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-71823",
+      "before": "속초상고등학교",
+      "after": "설악고등학교 (강원)",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-72456",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-72463",
+      "before": "대구상고등학교",
+      "after": "대구상원고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-72535",
+      "before": "부산공고등학교",
+      "after": "부산공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-72643",
+      "before": "선린인고등학교",
+      "after": "선린인터넷고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-72720",
+      "before": "포철공고등학교",
+      "after": "포항제철공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-73136",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-74453",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-74529",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-74540",
+      "before": "포철공고등학교",
+      "after": "포항제철공업고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-74635",
+      "before": "광주상고등학교",
+      "after": "광주동성고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-74650",
+      "before": "대구상고등학교",
+      "after": "대구상원고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-74729",
+      "before": "덕수정보고등학교",
+      "after": "덕수고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-74838",
+      "before": "선린인고등학교",
+      "after": "선린인터넷고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-74857",
+      "before": "경남상고등학교",
+      "after": "부경고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75340",
+      "before": "부산상고등학교",
+      "after": "개성고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75442",
+      "before": "속초상고등학교",
+      "after": "설악고등학교 (강원)",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75537",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75554",
+      "before": "경남상고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-75612",
+      "before": "경남상고등학교",
+      "after": "부경고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75663",
+      "before": "부산상고등학교",
+      "after": "개성고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75705",
+      "before": "경남상고등학교",
+      "after": "부경고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75739",
+      "before": "부산상고등학교",
+      "after": "개성고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75750",
+      "before": "속초상고등학교",
+      "after": "설악고등학교 (강원)",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75852",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-75867",
+      "before": "성남서고등학교",
+      "after": "성남고등학교 (경기)",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-76118",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-76146",
+      "before": "속초상고등학교",
+      "after": "설악고등학교 (강원)",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-76232",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-76355",
+      "before": "용마고등학교",
+      "after": "마산용마고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-76404",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-76455",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-76638",
+      "before": "한서고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-76650",
+      "before": "경남상고등학교",
+      "after": "부경고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-76729",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-77156",
+      "before": "효천고등학교",
+      "after": null,
+      "reason": "여러 지명 이력·동명이인 연결 추가 확인 필요로 보류"
+    },
+    {
+      "player_id": "KBO-77517",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-77564",
+      "before": "덕수정보고등학교",
+      "after": "덕수고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-77748",
+      "before": "성남서고등학교",
+      "after": "성남고등학교 (경기)",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-78119",
+      "before": "성남서고등학교",
+      "after": "성남고등학교 (경기)",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-79138",
+      "before": "군산상업고등학교",
+      "after": "군산상일고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-79192",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-79234",
+      "before": "선린인고등학교",
+      "after": "선린인터넷고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-79459",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-79545",
+      "before": "효천고등학교",
+      "after": "순천효천고등학교",
+      "reason": "출처 근거 정규화"
+    },
+    {
+      "player_id": "KBO-79866",
+      "before": "진흥고등학교",
+      "after": "광주진흥고등학교",
+      "reason": "출처 근거 정규화"
+    }
+  ]
+}

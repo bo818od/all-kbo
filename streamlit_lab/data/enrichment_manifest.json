@@ -1,0 +1,44 @@
+{
+  "awards": 523,
+  "unmatched": 2,
+  "positions": 1111,
+  "sources": [
+    {
+      "title": "KBO MVP",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41083865",
+      "revision": 41083865,
+      "sha256": "e2c534c1233c86e525bca644a0aba9013901ef9e1a98be4032cb94c769373177",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "KBO 신인상",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=41745732",
+      "revision": 41745732,
+      "sha256": "56721a17e11bf597055fe35cd7e7eb53c8718f3b18c19de30bc1c1b71bb5ca0e",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "KBO 골든글러브",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42342908",
+      "revision": 42342908,
+      "sha256": "6f3e0a26d363825fc4f31235e8401df493903330f23b34896bfc0473aef16951",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인"
+    },
+    {
+      "title": "2026 KBO 팀 순위 공개 보관본",
+      "source_url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/standings.json",
+      "sha256": "bd7cecc344d4c25de787250bfbdfd9442697e72b24b2d0d7882bb74812400c27"
+    },
+    {
+      "title": "안현민 선수 문서 - 2025 신인왕 보완",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486749",
+      "revision": 42486749,
+      "sha256": "e6fd230e7f8467d2da21c01f8f2143012913e88548aef58c6d7e7b3a5b4a2e8f",
+      "license": "CC BY-SA / 위키백과 원문 이용조건 확인",
+      "quote": "2025년 타율 0.334, 22홈런, 80타점을 기록하였고, 0.448 출루율을 기록하며 KBO 출루율왕에 올랐고, KBO 신인왕과 외야수 골든글러브도 수상하였다.",
+      "binding": "공식 KBO ID 52001 + 2025 KT 경기/타수/안타/홈런 일치"
+    }
+  ],
+  "binding_policy": "이름/명시적별칭+수상연도+구단계보+유형의 유일한 선수ID",
+  "rookie_audit": "1983~2025 43명. 종합 표 1983~2024 + ID/시즌 핵심 기록을 대조한 안현민 문서로 2025 보완"
+}

@@ -1,0 +1,6573 @@
+{
+  "ok": true,
+  "verified_sb_seasons": 528,
+  "new_sb_seasons": 160,
+  "new_players": 15,
+  "known_value_conflicts": [],
+  "source_issues": [
+    {
+      "player_id": "KBO-93607",
+      "season": "2005",
+      "reason": "시즌 핵심 수치 불일치: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2013",
+      "reason": "시즌 핵심 수치 불일치: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2016",
+      "reason": "시즌 핵심 수치 불일치: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354"
+    },
+    {
+      "player_id": "KBO-79608",
+      "reason": "원문 통산 도루와 시즌 도루 합계 불일치",
+      "summary": "133",
+      "season_sum": 139,
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2004",
+      "reason": "시즌 핵심 수치 불일치: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2010",
+      "reason": "시즌 핵심 수치 불일치: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1992",
+      "reason": "시즌 핵심 수치 불일치: G,AB",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1987",
+      "reason": "시즌 핵심 수치 불일치: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1994",
+      "reason": "시즌 핵심 수치 불일치: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2019",
+      "reason": "시즌 핵심 수치 불일치: AB",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2022",
+      "reason": "시즌 핵심 수치 불일치: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2013",
+      "reason": "시즌 핵심 수치 불일치: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2016",
+      "reason": "시즌 핵심 수치 불일치: H",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1993",
+      "reason": "시즌 핵심 수치 불일치: G",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701"
+    },
+    {
+      "player_id": "KBO-67304",
+      "reason": "원문 통산 도루와 시즌 도루 합계 불일치",
+      "summary": "181",
+      "season_sum": 211,
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437"
+    }
+  ],
+  "sources": [
+    {
+      "player_id": "KBO-79231",
+      "title": "정수빈",
+      "revision": 42684398,
+      "sha256": "08b69f0f10fb17a10b0ec9341e71e3244b1d03c52156dc6863f6ad1ff0cda54f",
+      "verified_seasons": 17
+    },
+    {
+      "player_id": "KBO-78168",
+      "title": "서건창",
+      "revision": 42667236,
+      "sha256": "245f903c753fc44130946e3d0ac957846bd790d74f609af8786b6dc452710282",
+      "verified_seasons": 16
+    },
+    {
+      "player_id": "KBO-93607",
+      "title": "이종범",
+      "revision": 42421035,
+      "sha256": "24d84a238c843e588f37b70c6875ae46b4e9960c1e6c182001dd789949967c23",
+      "verified_seasons": 15
+    },
+    {
+      "player_id": "KBO-72133",
+      "title": "박용택",
+      "revision": 42485995,
+      "sha256": "44ad93cb4630b3267d8ac9e3becc45d492b97ae9f620f18d410cfb911bfbb416",
+      "verified_seasons": 19
+    },
+    {
+      "player_id": "KBO-62415",
+      "title": "박해민",
+      "revision": 42593236,
+      "sha256": "62f4d56620e5fca43614a06dd9821b50e1fc05a49eba8153b0d96b5b16b1b939",
+      "verified_seasons": 13
+    },
+    {
+      "player_id": "KBO-74540",
+      "title": "강민호",
+      "revision": 42484232,
+      "sha256": "7735f270ebef7251076e84ac7978b93077f351d93942b236f0582d5068d9bd3b",
+      "verified_seasons": 22
+    },
+    {
+      "player_id": "KBO-77532",
+      "title": "손아섭",
+      "revision": 42684207,
+      "sha256": "7a51381856bab60da3edbccb9d58efdf1f180b552a56db375ec7b0519990ddfa",
+      "verified_seasons": 19
+    },
+    {
+      "player_id": "KBO-99222",
+      "title": "홍성흔",
+      "revision": 42110696,
+      "sha256": "7dbbbd1d23d949d26a3983e2c931e4e7c177c4d958babdd2ef2fdd03bec0decc",
+      "verified_seasons": 18
+    },
+    {
+      "player_id": "KBO-79402",
+      "title": "김상수 (1990년생 야구 선수)",
+      "revision": 42664354,
+      "sha256": "7fa779505a09f83293d456c4e1b140b467d3fb43ec38ead1cba96248401645e5",
+      "verified_seasons": 14
+    },
+    {
+      "player_id": "KBO-71432",
+      "title": "박한이",
+      "revision": 42486254,
+      "sha256": "8bd563096b3cef8514101b69c9202c88fe53822bd5084c127c11ac75daaf1926",
+      "verified_seasons": 19
+    },
+    {
+      "player_id": "KBO-79608",
+      "title": "안치홍",
+      "revision": 42667239,
+      "sha256": "90dc193bf59b5332d0b8331df69759e31866f196d8d547b83412621af7a032c1",
+      "verified_seasons": 17
+    },
+    {
+      "player_id": "KBO-90419",
+      "title": "김동수 (야구인)",
+      "revision": 42484525,
+      "sha256": "935bacbb2e1d1bdfa2e283c129a0002b3523c0206080f4c1b61e6974b4d36a1d",
+      "verified_seasons": 20
+    },
+    {
+      "player_id": "KBO-71564",
+      "title": "이대호",
+      "revision": 42558509,
+      "sha256": "9bdec9ad1a60baf9d2d617ce4db489d2a915904b3b1f340430d91b9950827c6f",
+      "verified_seasons": 17
+    },
+    {
+      "player_id": "KBO-76232",
+      "title": "양의지",
+      "revision": 42593294,
+      "sha256": "a1dd6eb6640a972a2b12329d7a57bb9a99f31502296b50c9b959af743de0aded",
+      "verified_seasons": 17
+    },
+    {
+      "player_id": "KBO-75847",
+      "title": "최정",
+      "revision": 42488622,
+      "sha256": "ba04c3c8e6c6f0f12d7d00538206a257be2d6e8b55f8af8f1e682e5d07133f5f",
+      "verified_seasons": 21
+    },
+    {
+      "player_id": "KBO-93410",
+      "title": "양준혁",
+      "revision": 42394822,
+      "sha256": "d60d1f030dfae93d6f3faa7743f2f330fdea8c15209f8c7d00931c5834c01049",
+      "verified_seasons": 16
+    },
+    {
+      "player_id": "KBO-92809",
+      "title": "박경완",
+      "revision": 42485788,
+      "sha256": "deb855b4bac057fc5e8bd3bb5e891a43d83035634e3e93fc78146229944bf122",
+      "verified_seasons": 22
+    },
+    {
+      "player_id": "KBO-75808",
+      "title": "정근우",
+      "revision": 42399538,
+      "sha256": "e4ece5d2beeee292a803343a23d172e9c91a1efe09e3603e780f6c904a76b3e4",
+      "verified_seasons": 16
+    },
+    {
+      "player_id": "KBO-52605",
+      "title": "김도영 (2003년)",
+      "revision": 42673718,
+      "sha256": "f27d91e1e065c09c2fa34219cbd46a7815b99be085420eb111dfe394fe8de45e",
+      "verified_seasons": 4
+    },
+    {
+      "player_id": "KBO-95436",
+      "title": "이승엽",
+      "revision": 42656501,
+      "sha256": "f99ee144cf52299d6f7b0a5ca41128eec3713e32d0e06fd4be2bacf01dba3d0a",
+      "verified_seasons": 15
+    },
+    {
+      "player_id": "KBO-87760",
+      "title": "장종훈",
+      "revision": 42487980,
+      "sha256": "fa35d7049dce4fd8f9248a214e07f4be5b311839ea53e1cfdb418dd53492bc4b",
+      "verified_seasons": 17
+    },
+    {
+      "player_id": "KBO-76313",
+      "title": "황재균",
+      "revision": 42488826,
+      "sha256": "fb4928557adbd6881b83fef872d5345d1689ac13abb82dac90795a178ca09bc6",
+      "verified_seasons": 16
+    },
+    {
+      "player_id": "KBO-50500",
+      "title": "황성빈",
+      "revision": 42488819,
+      "sha256": "54939f8250ae527e8a6062133aba3aec82074b3718d2a8e99305e30ca7927517",
+      "verified_seasons": 4
+    },
+    {
+      "player_id": "KBO-88510",
+      "title": "김응국",
+      "revision": 42485123,
+      "sha256": "716a47780a1a68caba005fb553cf2421810d2d9b355086f220ae6827a80e1c2f",
+      "verified_seasons": 15
+    },
+    {
+      "player_id": "KBO-96616",
+      "title": "김종국 (야구인)",
+      "revision": 42564686,
+      "sha256": "57a010a4e8ca4c1c72a1d3bfb2cca288b353b4b2f2945906600936057d06d068",
+      "verified_seasons": 14
+    },
+    {
+      "player_id": "KBO-82116",
+      "title": "김재박",
+      "revision": 42547429,
+      "sha256": "2361cd7691bfcccdfc74995df5f12032bbab474312d51fc79b6a44559ce27a2d",
+      "verified_seasons": 11
+    },
+    {
+      "player_id": "KBO-85620",
+      "title": "이순철",
+      "revision": 42487380,
+      "sha256": "853ae02a220f1fb1d58742832a63e8be26598c0afb37defe1eb79f893f658325",
+      "verified_seasons": 14
+    },
+    {
+      "player_id": "KBO-70410",
+      "title": "김주찬",
+      "revision": 42485315,
+      "sha256": "e9111e098ebcc96810b4021ad8d68d2654953b77f5e71dda84c248447c3c9e41",
+      "verified_seasons": 19
+    },
+    {
+      "player_id": "KBO-78168",
+      "title": "서건창",
+      "revision": 42667236,
+      "sha256": "397c349f666a26c92406ae471d8ba4d951efba1a3931a7409f1995ea62ad86b4",
+      "verified_seasons": 16
+    },
+    {
+      "player_id": "KBO-62907",
+      "title": "박민우 (야구 선수)",
+      "revision": 42593250,
+      "sha256": "071fd30fc26d8b067633644a70f13ce455cfb80aae790e92564b93334ff6d1c5",
+      "verified_seasons": 13
+    },
+    {
+      "player_id": "KBO-66108",
+      "title": "홍창기",
+      "revision": 42693698,
+      "sha256": "2f34f79c85058b6bd1b796b2ea328a95fe891a4b1437966328e5d017a9e39c15",
+      "verified_seasons": 9
+    },
+    {
+      "player_id": "KBO-50458",
+      "title": "김지찬",
+      "revision": 42600690,
+      "sha256": "673322f018d4c457b8ea277983fc1082fdbe35eee458e8b1174d95ea043392c1",
+      "verified_seasons": 5
+    },
+    {
+      "player_id": "KBO-79402",
+      "title": "김상수 (1990년생 야구 선수)",
+      "revision": 42664354,
+      "sha256": "f0488da2b623166d5571bf07d5bb4357a1291de91fdf755b9d38e81ae974662d",
+      "verified_seasons": 14
+    },
+    {
+      "player_id": "KBO-79231",
+      "title": "정수빈",
+      "revision": 42684398,
+      "sha256": "1524f735075395acc13e0aff762f4845839ebbf06b5a588d72a9c4aca402f053",
+      "verified_seasons": 17
+    },
+    {
+      "player_id": "KBO-62415",
+      "title": "박해민",
+      "revision": 42593236,
+      "sha256": "08ff54fb3bdfb2a0b4eaab6e559ee040afa54f000b961f8e314de4134a9d87f6",
+      "verified_seasons": 13
+    },
+    {
+      "player_id": "KBO-73153",
+      "title": "이대형",
+      "revision": 42487221,
+      "sha256": "5e3525b4950d4ec7858684e8082401612b3659d647eb5d6d31ede7248ec3541e",
+      "verified_seasons": 17
+    },
+    {
+      "player_id": "KBO-93242",
+      "title": "김민호 (1969년)",
+      "revision": 42484701,
+      "sha256": "c44459b698695963933a969042a7dd9bc18375487ab308f17521e8f2fc5a10b6",
+      "verified_seasons": 10
+    },
+    {
+      "player_id": "KBO-91511",
+      "title": "전준호 (1969년)",
+      "revision": 42488074,
+      "sha256": "7b86064c48dc95d4e824f2e35f5aef9f03fc58db11c427b266281f75d5e9ca52",
+      "verified_seasons": 19
+    },
+    {
+      "player_id": "KBO-67304",
+      "title": "김혜성 (야구 선수)",
+      "revision": 42678437,
+      "sha256": "23844a618f31f58c7a49ab0d6fd1bf54ec933cb680f890b2ed96e4fe521e3564",
+      "verified_seasons": 8
+    }
+  ],
+  "added": [
+    {
+      "player_id": "KBO-78168",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_and_verified_career_G_H_AB_SB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_and_verified_career_G_H_AB_SB"
+    },
+    {
+      "player_id": "KBO-50500",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488819",
+      "verification": "season_G_H_and_verified_career_G_H_AB_SB"
+    },
+    {
+      "player_id": "KBO-50500",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488819",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50500",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "51",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488819",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50500",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488819",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1989",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1990",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "29",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "50",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "39",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "16",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1982",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1983",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1984",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1985",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "50",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1986",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "38",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1987",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "33",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1988",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1989",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "39",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1990",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "14",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1985",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1986",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "19",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1987",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1988",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "58",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1989",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "24",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1990",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "56",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "44",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "29",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "29",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "44",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "65",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "50",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "46",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "17",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "28",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_and_verified_career_G_H_AB_SB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "42",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "37",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "53",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "63",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "64",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "66",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "44",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "37",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "17",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "47",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "46",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "37",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "14",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "33",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "75",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "69",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "35",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "38",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "27",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "53",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "16",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "46",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "30",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    }
+  ],
+  "verification_rows": [
+    {
+      "player_id": "KBO-79231",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "24",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "39",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "52",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79231",
+      "season": "2026",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684398",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "39",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "48",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "17",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "24",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_and_verified_career_G_H_AB_SB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-78168",
+      "season": "2026",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "73",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "84",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "57",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "64",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "35",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "50",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "42",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93607",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42421035",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "42",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "43",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "16",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "19",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "30",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-72133",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485995",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "36",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "60",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "52",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "40",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "36",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "24",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "36",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "24",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "43",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62415",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "49",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593236",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-74540",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484232",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "36",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "42",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "14",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-77532",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42684207",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-99222",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42110696",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "30",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "29",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "53",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79402",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42664354",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "17",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "17",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71432",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42486254",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "16",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "19",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "14",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-79608",
+      "season": "2026",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42667239",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1990",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-90419",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484525",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-71564",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42558509",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_and_verified_career_G_H_AB_SB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76232",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593294",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "19",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "24",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75847",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488622",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93410",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42394822",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-92809",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485788",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "45",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "24",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "40",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "53",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "33",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "28",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-75808",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42399538",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-52605",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42673718",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-52605",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42673718",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-52605",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "40",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42673718",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-52605",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42673718",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-95436",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42656501",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1988",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1989",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1990",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "1",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-87760",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487980",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "30",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "17",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "14",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "6",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "4",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-76313",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488826",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50500",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488819",
+      "verification": "season_G_H_and_verified_career_G_H_AB_SB"
+    },
+    {
+      "player_id": "KBO-50500",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488819",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50500",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "51",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488819",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50500",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488819",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1989",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1990",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "29",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-88510",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485123",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "50",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "39",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "16",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-96616",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42564686",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1982",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1983",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1984",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1985",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "50",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1986",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "38",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1987",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "33",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1988",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1989",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "39",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1990",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "14",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-82116",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42547429",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1985",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1986",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "19",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1987",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1988",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "58",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1989",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "24",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1990",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "56",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "44",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "29",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-85620",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487380",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "29",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "44",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "65",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "8",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-70410",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42485315",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "9",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "50",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "46",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "17",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "12",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "32",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-62907",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "28",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42593250",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "10",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_and_verified_career_G_H_AB_SB"
+    },
+    {
+      "player_id": "KBO-66108",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "3",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42693698",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "21",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "42",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-50458",
+      "season": "2025",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42600690",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "37",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "15",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "53",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "63",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "64",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2010",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "66",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2011",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2012",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2013",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "13",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2014",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2015",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "44",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2016",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "37",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-73153",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42487221",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "17",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "47",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "46",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "22",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "37",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "14",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "7",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-93242",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "5",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42484701",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1991",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1992",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "33",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1993",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "75",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1994",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1995",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "69",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1996",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1997",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "23",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1998",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "35",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "1999",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "38",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2000",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2001",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "27",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2002",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "26",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2003",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2004",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "53",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2005",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "18",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2006",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2007",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "11",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2008",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "16",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-91511",
+      "season": "2009",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "2",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42488074",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2017",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "0",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2018",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "31",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2019",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "20",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2020",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2021",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "46",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2022",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "34",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2023",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "25",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    },
+    {
+      "player_id": "KBO-67304",
+      "season": "2024",
+      "position_group": "Hitter",
+      "metric": "SB",
+      "value": "30",
+      "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42678437",
+      "verification": "season_G_H_AB"
+    }
+  ],
+  "policy": "핵심 수치·구단·연도 일치 행만 보완. 원문 요약과 시즌 합계 충돌 시 시즌별 검증값을 사용하고 충돌을 공개. 미확보 시즌은 0으로 추정하지 않음."
+}

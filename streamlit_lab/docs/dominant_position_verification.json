@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "cache_version": 23,
+  "data_sha256": "89d522e602c811a3b48b566dc7b35fdf033703692cefa46fb4f9e0ddd972af74",
+  "boards": 300,
+  "modes": [
+    {
+      "difficulty": "쉬움",
+      "boards": 100,
+      "minimum_required": 20,
+      "maximum_allowed": null,
+      "observed_min": 20,
+      "observed_max": 460,
+      "position_conditions": {
+        "내야수": 20,
+        "투수": 11,
+        "포수": 11,
+        "외야수": 17
+      }
+    },
+    {
+      "difficulty": "보통",
+      "boards": 100,
+      "minimum_required": 10,
+      "maximum_allowed": null,
+      "observed_min": 10,
+      "observed_max": 460,
+      "position_conditions": {
+        "투수": 17,
+        "내야수": 14,
+        "포수": 10,
+        "외야수": 18
+      }
+    },
+    {
+      "difficulty": "어려움",
+      "boards": 100,
+      "minimum_required": 5,
+      "maximum_allowed": null,
+      "observed_min": 5,
+      "observed_max": 371,
+      "position_conditions": {
+        "내야수": 16,
+        "투수": 11,
+        "포수": 15,
+        "외야수": 17
+      }
+    }
+  ],
+  "position_counts": {
+    "내야수": 495,
+    "투수": 1229,
+    "포수": 141,
+    "외야수": 409
+  },
+  "classified_players": 2274,
+  "seconds": 2.204
+}

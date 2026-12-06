@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "searches": [
+    "우투좌타 선수",
+    "좌투 투수"
+  ],
+  "conditions": [
+    "드래프트 1라운드 지명",
+    "좌투좌타",
+    "삼성 소속 경험",
+    "SSG 소속 경험",
+    "통산 1,500 타점 이하",
+    "통산 500 도루 이하"
+  ],
+  "combined_answer_submitted": "KBO-50812",
+  "numeric_operator": "le",
+  "mobile_overflow": false,
+  "console_errors": []
+}

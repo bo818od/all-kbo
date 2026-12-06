@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "tracked_files_scanned": 378,
+  "actual_key_value_matches": [],
+  "env_tracked": false,
+  "contact_in_user_agent": true,
+  "configured_request_interval_seconds": 0.5,
+  "retry_429_test_calls": 2,
+  "retry_after_one_second_honored": true,
+  "retry_test_scope": "HTTP429는 명시적 대역, 실제 위키 연결은 live_collection.json",
+  "separated_modules": [
+    "kbo/data.py",
+    "kbo/vector_store.py",
+    "kbo/collector.py",
+    "kbo/prompts.py",
+    "kbo/pipeline.py",
+    "app.py"
+  ],
+  "source_hashes": {
+    "kbo/data.py": "ffcf4cfd48b7ac8acd6b4e7a4e1390e9fc37bed1c323adf3ad9eff3523504f0f",
+    "kbo/vector_store.py": "cfd4fe52eec0eb738576c2653559a1f613b59bd6d540341cc5a810904325f5d3",
+    "kbo/collector.py": "397f1e1563632bc6c90628f84255d1f64a698603867d78dbf25901a9ef8036ec",
+    "kbo/prompts.py": "0283d031ffeaa1ec97f49060aafaab771813b63d714ca99e8cc803fd73b5874c",
+    "kbo/pipeline.py": "66fecd0f3b451cb381c1e484cce25c3fa6e786f61e71c53db9691383053aeecb",
+    "app.py": "77d52a66a98959084f98806cbe1f451d8a0152e0f147f23a4d2e04fc7df2cedd"
+  },
+  "optional_requirements": "F2013,F2014,F2015,F2016 미선택 — requirements_mapping.md",
+  "peer_review_performed": false
+}

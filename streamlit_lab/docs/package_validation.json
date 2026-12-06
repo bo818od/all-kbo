@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "clean_extract_tests": 132,
+  "season_rows": 19967,
+  "players": 3626,
+  "career_rows": 4447,
+  "awards": 522,
+  "supplement_values": 811,
+  "position_evidence": 1111,
+  "grid_scope": "현재10구단·통산/수상/확인포지션",
+  "browser_hard_grid_completed": 9,
+  "excluded": [
+    ".env",
+    "venv",
+    ".venv",
+    "__pycache__",
+    "chroma_db",
+    ".git",
+    "backups"
+  ],
+  "failed": 0,
+  "skipped": 0,
+  "seconds": 106.69,
+  "archive_integrity": true,
+  "post_clean_frontend_check": "StrikeOut 화면경계보정 JS 변경은 실제390px Chromium 클릭/좌표검증으로 확인",
+  "final_source_tests": 132,
+  "final_source_failed": 0,
+  "final_source_skipped": 0,
+  "final_source_seconds": 90.32
+}

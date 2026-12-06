@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "ball": {
+    "font": "\"Apple Color Emoji\", \"Segoe UI Emoji\", \"Noto Color Emoji\", emoji",
+    "size": "32px",
+    "width": 44,
+    "height": 44
+  },
+  "emoji": "⚾️",
+  "bingo_condition_selector": false,
+  "bingo_attempts": 12,
+  "search_borders": {
+    "main": {
+      "width": "2px",
+      "color": "rgb(16, 42, 67)"
+    },
+    "natural": {
+      "width": "2px",
+      "color": "rgb(16, 42, 67)"
+    },
+    "bingo": {
+      "width": "2px",
+      "color": "rgb(16, 42, 67)"
+    },
+    "chat": {
+      "width": "2px",
+      "color": "rgb(16, 42, 67)"
+    }
+  },
+  "console_errors": []
+}

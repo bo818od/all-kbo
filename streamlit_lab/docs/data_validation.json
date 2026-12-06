@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "rows": 19967,
+  "unique_players": 3626,
+  "unique_player_season_team": 17924,
+  "unique_player_season_team_role": 19967,
+  "errors": [],
+  "warnings": []
+}

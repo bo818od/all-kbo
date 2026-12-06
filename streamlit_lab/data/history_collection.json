@@ -1,0 +1,359 @@
+{
+  "repository": "PsyproLEE/KBO_statics",
+  "commit": "6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa",
+  "mode": "KBO 공개 보관본 수집 (공식 사이트 직접 수집 아님)",
+  "collected_at": "2026-10-22T07:08:39.792637+00:00",
+  "rows": 19967,
+  "unique_players": 3626,
+  "seasons": [
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "unverified_user_rows_included": 0,
+  "identity_links": 0,
+  "photo_references": 607,
+  "photo_binaries_downloaded": 1,
+  "duplicate_source_rows_collapsed": 0,
+  "rejected_rows": [],
+  "quality_note_rows": 2114,
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/README.md",
+      "sha256": "dc39c558f965fb25845261326b04bbaff7bd924020bf2a8b9c265a94da675e5a",
+      "bytes": 2243
+    },
+    {
+      "path": "web/public/data/meta.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/meta.json",
+      "sha256": "768f86bed03ffbb29689d0c3d9e3d43daf87868e369f80172400453320788d10",
+      "bytes": 111
+    },
+    {
+      "path": "web/public/data/players.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/players.json",
+      "sha256": "e7921f485cf20673b447a211e16254272cf3bb23efbfe8f8e31372d8788b19fd",
+      "bytes": 225594
+    },
+    {
+      "path": "web/public/data/hitters.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/hitters.json",
+      "sha256": "0e480dc2cb9f5d1514987ac9ee34d5091bbaa21dd807d48941a5027294bff02f",
+      "bytes": 136174
+    },
+    {
+      "path": "web/public/data/pitchers.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/pitchers.json",
+      "sha256": "af1d7056ba69b0ad8a0442cd357a001f8536e79d65f8264341960ec0b65b83db",
+      "bytes": 130509
+    },
+    {
+      "path": "web/public/data/season/1982.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1982.json",
+      "sha256": "c467e469b302ef5efea483813e818bea55172573d42c38a5ab6d19e80369abae",
+      "bytes": 87382
+    },
+    {
+      "path": "web/public/data/season/1983.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1983.json",
+      "sha256": "945caddae8d7d0db157bc1dcb4f98e2589a99fa6be66bc73ea6395f614719a81",
+      "bytes": 100475
+    },
+    {
+      "path": "web/public/data/season/1984.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1984.json",
+      "sha256": "e05a9a0fd986879085e9f3a0aa3dfa06fa7ef6ca77eddde1fdb23d612bef9409",
+      "bytes": 112562
+    },
+    {
+      "path": "web/public/data/season/1985.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1985.json",
+      "sha256": "6cfa3cb742c6ac1f1234d2ce1cb7d90680f49cab42de3a53ebb93f2c146bfa8e",
+      "bytes": 123928
+    },
+    {
+      "path": "web/public/data/season/1986.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1986.json",
+      "sha256": "5a9269b7fde1af9f142ae37eca83e851b4904f7703d37d439cea816b5944db83",
+      "bytes": 153191
+    },
+    {
+      "path": "web/public/data/season/1987.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1987.json",
+      "sha256": "e2d7fe32ba8905bfcee44cf23ca7c5cdc37fa377513dc18d92032f0a70ea366f",
+      "bytes": 149206
+    },
+    {
+      "path": "web/public/data/season/1988.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1988.json",
+      "sha256": "537ac97cc1bd04ba0188b7f8800af17c92e11cd9b934ffdd13b168655200f2d2",
+      "bytes": 158395
+    },
+    {
+      "path": "web/public/data/season/1989.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1989.json",
+      "sha256": "ad39e2ef68a70651d3e6ac72d7f303dd202c94e4f8b88197732d237774d2d946",
+      "bytes": 181708
+    },
+    {
+      "path": "web/public/data/season/1990.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1990.json",
+      "sha256": "29cd4b606aa29f387d5b8efd9f0de5532382b265fe2084b56ae342131a9b6433",
+      "bytes": 183951
+    },
+    {
+      "path": "web/public/data/season/1991.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1991.json",
+      "sha256": "7860da520f5ea66ffc942cbabef4ed3147f245a5235ee3bf774ab80a23f899f0",
+      "bytes": 214948
+    },
+    {
+      "path": "web/public/data/season/1992.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1992.json",
+      "sha256": "60b81610d83a6cd1b0e506198671b9627e1f48cb51f901f46a8abf8e39e98188",
+      "bytes": 211841
+    },
+    {
+      "path": "web/public/data/season/1993.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1993.json",
+      "sha256": "9eeb87e04e081e3f9309044ae7905e3cb68dc0b0adc2bb613c5e3b3c5beaaf27",
+      "bytes": 194936
+    },
+    {
+      "path": "web/public/data/season/1994.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1994.json",
+      "sha256": "aa4b215192758c8fb8ffe8c591be80085ad03bc83fec25cfb18218dd98a1e917",
+      "bytes": 215207
+    },
+    {
+      "path": "web/public/data/season/1995.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1995.json",
+      "sha256": "abad477fbf67ed66ec4936686e4758d7791ca22add441255e6191ad636170154",
+      "bytes": 210945
+    },
+    {
+      "path": "web/public/data/season/1996.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1996.json",
+      "sha256": "378e3bfc89ec2b47dce2e51f84cd7345719479760057c00d1b51bff98554fbb6",
+      "bytes": 220144
+    },
+    {
+      "path": "web/public/data/season/1997.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1997.json",
+      "sha256": "a37baf3c9d1613add90f4842c51f69ae0abd97490c5c6cf68622f52d0debbcbd",
+      "bytes": 215831
+    },
+    {
+      "path": "web/public/data/season/1998.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1998.json",
+      "sha256": "cb8987547411a42c3fd5bf03d17bc4c731479bd9c8143bcb363ed748bcdaa173",
+      "bytes": 195239
+    },
+    {
+      "path": "web/public/data/season/1999.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/1999.json",
+      "sha256": "68fbed4e10aeb698f2002b4de5a369ceb2eefdc24b6cbaa930d1e86835340718",
+      "bytes": 202017
+    },
+    {
+      "path": "web/public/data/season/2000.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2000.json",
+      "sha256": "2b31bc1c74524ec85951c5752e1e750e96198b1d585b46b79c75ae9e569010b2",
+      "bytes": 212426
+    },
+    {
+      "path": "web/public/data/season/2001.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2001.json",
+      "sha256": "a99e167a327b9c7c207094996c0f1b8e810abe3b3f2af9a09ad2e90ded799223",
+      "bytes": 261225
+    },
+    {
+      "path": "web/public/data/season/2002.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2002.json",
+      "sha256": "5c9253042af288820008d63c43f131ebdf241892cc8cbc421ac15058fab5a4dd",
+      "bytes": 258911
+    },
+    {
+      "path": "web/public/data/season/2003.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2003.json",
+      "sha256": "8bfa259dfc15fc6ac76e965d116803b9fcec10197c6efab417730fbe56d0cf75",
+      "bytes": 262832
+    },
+    {
+      "path": "web/public/data/season/2004.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2004.json",
+      "sha256": "d4d0f4eb05fa79bc5316f03c386cbd18eafd01513bc99a1465dab5f6ffaa5bf3",
+      "bytes": 284286
+    },
+    {
+      "path": "web/public/data/season/2005.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2005.json",
+      "sha256": "3ceda2f93910b76c7d7635de979493c94702a57245c9bc71146a57a7c64da407",
+      "bytes": 262666
+    },
+    {
+      "path": "web/public/data/season/2006.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2006.json",
+      "sha256": "073684be84829c37bf0f8aebb9d6e50c8876422afb60b71a80ea4914a37ab837",
+      "bytes": 256164
+    },
+    {
+      "path": "web/public/data/season/2007.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2007.json",
+      "sha256": "f606528b91328afbea72a6089f9bc3083f10dac91db0bc45383bbabf0712b03b",
+      "bytes": 261744
+    },
+    {
+      "path": "web/public/data/season/2008.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2008.json",
+      "sha256": "6e5fd38df3c7f2d30c53dddd4ba0ecddaa559affe47b4e8e07d449b79d3f5a5f",
+      "bytes": 280363
+    },
+    {
+      "path": "web/public/data/season/2009.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2009.json",
+      "sha256": "5e6980c8671eedc0d26917768ce441f9f066e8bf77a121075eef2dfa11267d84",
+      "bytes": 284030
+    },
+    {
+      "path": "web/public/data/season/2010.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2010.json",
+      "sha256": "9ff017c2b392884c056d01abcc4ca9ff700f41f9809aaeb850b1e547cb7582fa",
+      "bytes": 278026
+    },
+    {
+      "path": "web/public/data/season/2011.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2011.json",
+      "sha256": "85cf19397bf43eec9188973c6a7102517ae51f8f7123332ddaa6310eb6b3d4b6",
+      "bytes": 271591
+    },
+    {
+      "path": "web/public/data/season/2012.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2012.json",
+      "sha256": "df5ae86d997c18e6e76f63c6e7426af3d3721aef7a4ff61cf59268328c9f45d2",
+      "bytes": 284819
+    },
+    {
+      "path": "web/public/data/season/2013.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2013.json",
+      "sha256": "0999b19d73ae5616233d0ec5a55b646dfbb79f181e0af116968b0b6366710354",
+      "bytes": 303964
+    },
+    {
+      "path": "web/public/data/season/2014.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2014.json",
+      "sha256": "13653ad51a844040d2e56e2145173e53766836e42f409c47befcd3cfb4cbaed5",
+      "bytes": 310801
+    },
+    {
+      "path": "web/public/data/season/2015.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2015.json",
+      "sha256": "b4ee83225abe90faeb5417205dc658fe659ad3c9c828b537b54c3c3e5902b6e6",
+      "bytes": 375768
+    },
+    {
+      "path": "web/public/data/season/2016.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2016.json",
+      "sha256": "6abc0ec6e29df26d3acbdb0a6e66e7883e687d341e7f37fe3ad2ad12bd4c74e9",
+      "bytes": 379475
+    },
+    {
+      "path": "web/public/data/season/2017.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2017.json",
+      "sha256": "7bc4ef98ea285e3e41f3c89932cd6a7da88309bcecb5d24b9dca20cefda58ccc",
+      "bytes": 362603
+    },
+    {
+      "path": "web/public/data/season/2018.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2018.json",
+      "sha256": "55fe422284d6001babd549b44f8fd07eb38c846cc118eec20cc1ade74c5b5c29",
+      "bytes": 360450
+    },
+    {
+      "path": "web/public/data/season/2019.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2019.json",
+      "sha256": "fa9ebc9314412fc8a76c96496df3d675a46b1375a4e012fe055213e097c6af9f",
+      "bytes": 371198
+    },
+    {
+      "path": "web/public/data/season/2020.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2020.json",
+      "sha256": "6eeb8667f470e6dfc282f96cb8815a5c0182c62ba821572017653c62692003c9",
+      "bytes": 399644
+    },
+    {
+      "path": "web/public/data/season/2021.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2021.json",
+      "sha256": "f9e71d319a08121ae5cf889fe5abf7645ed9bd42a646c7cdb817cac61bb62a56",
+      "bytes": 428169
+    },
+    {
+      "path": "web/public/data/season/2022.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2022.json",
+      "sha256": "71cd335c9173dc47f13ed72f7929e6d35cd3868d0ec63b3e9b3fb05cca5e5b57",
+      "bytes": 390057
+    },
+    {
+      "path": "web/public/data/season/2023.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2023.json",
+      "sha256": "f87c9338d69a62a0489e2d8547e358bfa17c081a91bf127144e52b546340e9f2",
+      "bytes": 399193
+    },
+    {
+      "path": "web/public/data/season/2024.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2024.json",
+      "sha256": "7ddbe650a366a65efd924ee4c97525b3833f98c5e4b587f2a6320d8ffa9016a1",
+      "bytes": 415231
+    },
+    {
+      "path": "web/public/data/season/2025.json",
+      "url": "https://raw.githubusercontent.com/PsyproLEE/KBO_statics/6e3c2ac50ea8cc3f6d206f736aaa6704e05ff1fa/web/public/data/season/2025.json",
+      "sha256": "58184140914237c34f635f29c6f1044ab2356ad54b9b7e5d1b6712fd72a6aff2",
+      "bytes": 416139
+    }
+  ],
+  "source_caveat": "원저장소가 KBO 홈페이지 수집본이라고 명시한 공개 JSON. 수집 당시 홈페이지와 전 행 대조한 것은 아님. 별도 라이선스 미명시로 원문·권리 확인 필요."
+}

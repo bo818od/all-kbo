@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "archive": "Allkbo_제출.zip",
+  "code_revision": "1beb5c3",
+  "files": 376,
+  "crc_ok": true,
+  "excluded_path_violations": [],
+  "actual_secret_value_matches": [],
+  "checklist_pdf_included": true,
+  "pdf_sha256": "015f94b3da2c1f589385213e4f36fc5df96c2398ec22f9d6d273ae9a0cfb19a7",
+  "notes": "files는 이 검사 결과 JSON을 포함하여 한 번 더 만든 최종 ZIP 기준. ZIP 자체의 해시는 보고서 내부에 넣지 않음."
+}

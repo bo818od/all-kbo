@@ -1,0 +1,9 @@
+{
+  "rows": 7289,
+  "season_rows": 5877,
+  "career_rows": 1412,
+  "formula": "W / (W + L)",
+  "zero_decisions": "미확인(빈칸), 0 또는 1로 추정하지 않음",
+  "career": "정확히 합산 가능한 통산 승과 패로 계산. 시즌 승률 평균 사용 안 함",
+  "csv_sha256": "afe285551184519bcdf65bdd3f950f3f6b4bc76f72bdbf915dd9d7d543f3d97d"
+}

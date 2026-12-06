@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "numeric_operator": "ge",
+  "engine_version": 16,
+  "distinct_solution_size": 9,
+  "modes": [
+    {
+      "difficulty": "쉬움",
+      "maximum_candidates": 30,
+      "observed_minimum": 1,
+      "observed_maximum": 30,
+      "seeds": 100
+    },
+    {
+      "difficulty": "보통",
+      "maximum_candidates": 15,
+      "observed_minimum": 1,
+      "observed_maximum": 15,
+      "seeds": 100
+    },
+    {
+      "difficulty": "어려움",
+      "maximum_candidates": 3,
+      "observed_minimum": 1,
+      "observed_maximum": 3,
+      "seeds": 100
+    }
+  ]
+}

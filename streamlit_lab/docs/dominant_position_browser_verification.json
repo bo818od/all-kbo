@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "modes": [
+    {
+      "difficulty": "쉬움",
+      "conditions": [
+        "SSG 소속 경험",
+        "통산 100 경기 이상",
+        "우투우타",
+        "통산 승률 0.650 이상",
+        "외야수",
+        "올스타 선정·참여 · 확보 명단 1회 이상"
+      ],
+      "candidate_counts": [
+        23,
+        26,
+        24,
+        54,
+        219,
+        42,
+        76,
+        432,
+        80
+      ],
+      "answer": "KBO-50854",
+      "answer_position": "외야수",
+      "source_notice_visible": true
+    },
+    {
+      "difficulty": "보통",
+      "conditions": [
+        "삼성 소속 경험",
+        "통산 타율 0.290 이상",
+        "외야수",
+        "KT 소속 경험",
+        "좌투좌타",
+        "통산 1,000 안타 이상"
+      ],
+      "candidate_counts": [
+        14,
+        18,
+        38,
+        15,
+        10,
+        23,
+        31,
+        48,
+        27
+      ],
+      "answer": "KBO-51004",
+      "answer_position": "외야수",
+      "source_notice_visible": true
+    },
+    {
+      "difficulty": "어려움",
+      "conditions": [
+        "SSG 소속 경험",
+        "롯데 소속 경험",
+        "투수",
+        "통산 10 승 이상",
+        "우투좌타",
+        "통산 100 홀드 이상"
+      ],
+      "candidate_counts": [
+        93,
+        104,
+        356,
+        20,
+        19,
+        20,
+        6,
+        8,
+        20
+      ],
+      "answer": "KBO-50030",
+      "answer_position": "투수",
+      "source_notice_visible": true
+    }
+  ],
+  "mobile_overflow": false,
+  "console_errors": []
+}

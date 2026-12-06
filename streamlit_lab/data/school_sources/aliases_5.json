@@ -1,0 +1,82 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "휘문고",
+        "to": "휘문고등학교"
+      },
+      {
+        "from": "효천고등학교",
+        "to": "순천효천고등학교"
+      },
+      {
+        "from": "화순고",
+        "to": "화순고등학교"
+      },
+      {
+        "from": "효천고",
+        "to": "순천효천고등학교"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 50973,
+        "ns": 0,
+        "title": "휘문고등학교",
+        "pageprops": {
+          "page_image_free": "휘문고등학교_남관.JPG",
+          "wikibase_item": "Q7993659"
+        },
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-17T22:50:47Z",
+        "lastrevid": 42673118,
+        "length": 6924,
+        "fullurl": "https://ko.wikipedia.org/wiki/%ED%9C%98%EB%AC%B8%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%ED%9C%98%EB%AC%B8%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%ED%9C%98%EB%AC%B8%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90"
+      },
+      {
+        "pageid": 326346,
+        "ns": 0,
+        "title": "순천효천고등학교",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "unexpectedUnconnectedPage": "0"
+        },
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T23:14:05Z",
+        "lastrevid": 42416186,
+        "length": 3570,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EC%88%9C%EC%B2%9C%ED%9A%A8%EC%B2%9C%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EC%88%9C%EC%B2%9C%ED%9A%A8%EC%B2%9C%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EC%88%9C%EC%B2%9C%ED%9A%A8%EC%B2%9C%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90"
+      },
+      {
+        "pageid": 330261,
+        "ns": 0,
+        "title": "화순고등학교",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q12625630"
+        },
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T23:14:05Z",
+        "lastrevid": 42416841,
+        "length": 3610,
+        "fullurl": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%88%9C%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%ED%99%94%EC%88%9C%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%88%9C%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90"
+      }
+    ]
+  }
+}

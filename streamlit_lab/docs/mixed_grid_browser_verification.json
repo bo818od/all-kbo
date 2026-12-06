@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "multi_team_search_rendered": true,
+  "modes": [
+    {
+      "difficulty": "어려움",
+      "solved": 9,
+      "hint_count": 13,
+      "minimum": 5,
+      "all_hint_names_visible": true,
+      "search_scroll_before": 264,
+      "search_scroll_after": 264,
+      "labels": [
+        "MVP 1회 이상",
+        "SSG 소속 경험",
+        "통산 타율 0.300 이상",
+        "통산 30 승 이상",
+        "KIA 소속 경험",
+        "1980년대생"
+      ]
+    },
+    {
+      "difficulty": "보통",
+      "solved": 9,
+      "hint_count": 23,
+      "minimum": 15,
+      "all_hint_names_visible": true,
+      "search_scroll_before": 264,
+      "search_scroll_after": 264,
+      "labels": [
+        "KT 소속 경험",
+        "골든글러브 1회 이상",
+        "NC 소속 경험",
+        "LG 소속 경험",
+        "통산 20 홈런 이상",
+        "통산 30 승 이상"
+      ]
+    },
+    {
+      "difficulty": "쉬움",
+      "solved": 9,
+      "hint_count": 40,
+      "minimum": 30,
+      "all_hint_names_visible": true,
+      "search_scroll_before": 264,
+      "search_scroll_after": 264,
+      "labels": [
+        "키움 소속 경험",
+        "통산 100 경기 이상",
+        "롯데 소속 경험",
+        "2000년대생",
+        "통산 500 탈삼진 이상",
+        "통산 타율 0.250 이상"
+      ]
+    }
+  ],
+  "mobile_overflow": false,
+  "console_errors": []
+}

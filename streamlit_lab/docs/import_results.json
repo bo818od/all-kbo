@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "modules": [
+    "app",
+    "kbo.teams",
+    "kbo.career",
+    "kbo.services",
+    "kbo.navigation",
+    "kbo.presentation",
+    "kbo.grid",
+    "kbo.baseball",
+    "refresh_enrichment",
+    "collect_enrichment",
+    "collect_player_records",
+    "build_career_data"
+  ],
+  "method": "actual pytest imports + actual Streamlit startup + offline regeneration"
+}

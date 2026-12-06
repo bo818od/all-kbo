@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "source_url": "https://ko.wikipedia.org/w/index.php?oldid=42673718",
+  "text_characters": 11113,
+  "chunk_650_overlap_100": 21,
+  "chunk_300_overlap_60": 47,
+  "top_k_1_ids": [
+    "KBO-52605",
+    "KBO-52605:checklist-source:0"
+  ],
+  "top_k_3_ids": [
+    "KBO-52605",
+    "KBO-52605:checklist-source:0",
+    "KBO-52605:checklist-source:6",
+    "KBO-52605:checklist-source:9"
+  ],
+  "metadata_always_first": true,
+  "graph": {
+    "nodes": [
+      {
+        "id": "__start__",
+        "type": "runnable",
+        "data": {
+          "id": [
+            "langgraph",
+            "_internal",
+            "_runnable",
+            "RunnableCallable"
+          ],
+          "name": "__start__"
+        }
+      },
+      {
+        "id": "retrieve",
+        "type": "runnable",
+        "data": {
+          "id": [
+            "langgraph",
+            "_internal",
+            "_runnable",
+            "RunnableCallable"
+          ],
+          "name": "retrieve"
+        }
+      },
+      {
+        "id": "generate",
+        "type": "runnable",
+        "data": {
+          "id": [
+            "langgraph",
+            "_internal",
+            "_runnable",
+            "RunnableCallable"
+          ],
+          "name": "generate"
+        }
+      },
+      {
+        "id": "__end__"
+      }
+    ],
+    "edges": [
+      {
+        "source": "__start__",
+        "target": "retrieve"
+      },
+      {
+        "source": "retrieve",
+        "target": "generate"
+      },
+      {
+        "source": "generate",
+        "target": "__end__"
+      }
+    ]
+  }
+}

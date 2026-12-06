@@ -1,0 +1,66 @@
+{
+  "source": "네이버 스포츠 공개 구단 마크 이미지",
+  "rights": "각 구단 및 권리자에게 권리가 있습니다. 구단 식별용으로 표시하며 공식 서비스 제휴를 뜻하지 않습니다.",
+  "teams": [
+    {
+      "team": "KT",
+      "file": "KT.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/KT.png",
+      "sha256": "777a2b3a3cc4477e0282909d9f1db351a2746e9b5740446af8d93ce440f79940"
+    },
+    {
+      "team": "삼성",
+      "file": "SS.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/SS.png",
+      "sha256": "f5f100cc27d6f1a630427031cfd45529041df9eb1d67030844dae84f6517395e"
+    },
+    {
+      "team": "KIA",
+      "file": "HT.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/HT.png",
+      "sha256": "d44b3853767084c109d2de696f6ca97a7ac682a405ad95fb349c81a82bc2113e"
+    },
+    {
+      "team": "LG",
+      "file": "LG.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/LG.png",
+      "sha256": "ad6e68e3dc90a2e32058cab6162525ee9b97ae3762c8590e2c753a583be77f80"
+    },
+    {
+      "team": "두산",
+      "file": "OB.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/OB.png",
+      "sha256": "bb34206710102e4359996c76aaaf4ed147f9b4697de94538f2defc475ab0a998"
+    },
+    {
+      "team": "SSG",
+      "file": "SK.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/SK.png",
+      "sha256": "fcc6adf1c9f0a9a3ca8f72b6b585146524f7f87d158ab3b04666aca87f048916"
+    },
+    {
+      "team": "롯데",
+      "file": "LT.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/LT.png",
+      "sha256": "6a757b379d9cdf54c4721994cab7976e272dc1e3629e811111e9e82dc03e31d1"
+    },
+    {
+      "team": "NC",
+      "file": "NC.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/NC.png",
+      "sha256": "213e92890c106eae4787ac3f34e08c5bba2c3467280a83f399f004dad4c798e0"
+    },
+    {
+      "team": "한화",
+      "file": "HH.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/HH.png",
+      "sha256": "2acc2047bf65ef9b1ca567a2d740dab6078ac340536e2937cb1658493ed2566c"
+    },
+    {
+      "team": "키움",
+      "file": "WO.png",
+      "source_url": "https://sports-phinf.pstatic.net/team/kbo/default/WO.png",
+      "sha256": "c524db531186e3851af349b1c8303899e9a80b8d09177257027f8a0abb42deff"
+    }
+  ]
+}

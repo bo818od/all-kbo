@@ -1,0 +1,416 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "부산상업고등학교",
+        "to": "개성고등학교"
+      },
+      {
+        "from": "덕수정보산업고등학교",
+        "to": "덕수고등학교"
+      },
+      {
+        "from": "대구상고",
+        "to": "대구상원고등학교"
+      },
+      {
+        "from": "천안북일고",
+        "to": "북일고등학교"
+      },
+      {
+        "from": "대구상업고등학교",
+        "to": "대구상원고등학교"
+      },
+      {
+        "from": "경남상업고등학교",
+        "to": "부경고등학교"
+      },
+      {
+        "from": "용마고",
+        "to": "마산용마고등학교"
+      },
+      {
+        "from": "포철공고",
+        "to": "포항제철공업고등학교"
+      },
+      {
+        "from": "경기상고",
+        "to": "경기상업고등학교"
+      },
+      {
+        "from": "상원고",
+        "to": "상원고등학교"
+      },
+      {
+        "from": "선린인고",
+        "to": "선린인터넷고등학교"
+      },
+      {
+        "from": "포철고",
+        "to": "포항제철고등학교"
+      },
+      {
+        "from": "군산상업고등학교",
+        "to": "군산상일고등학교"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "구리인창고",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%A6%AC%EC%9D%B8%EC%B0%BD%EA%B3%A0",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EA%B5%AC%EB%A6%AC%EC%9D%B8%EC%B0%BD%EA%B3%A0&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%A6%AC%EC%9D%B8%EC%B0%BD%EA%B3%A0"
+      },
+      {
+        "pageid": 7979,
+        "ns": 0,
+        "title": "경기상업고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T08:27:22Z",
+        "lastrevid": 41728432,
+        "length": 5307,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EA%B8%B0%EC%83%81%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EA%B2%BD%EA%B8%B0%EC%83%81%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EA%B8%B0%EC%83%81%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Gyeonggi_Commercial_High_School_2.jpg",
+          "wikibase_item": "Q12583553"
+        }
+      },
+      {
+        "pageid": 7993,
+        "ns": 0,
+        "title": "덕수고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T08:27:14Z",
+        "lastrevid": 41722189,
+        "length": 4268,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EB%8D%95%EC%88%98%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EB%8D%95%EC%88%98%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EB%8D%95%EC%88%98%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q12592815"
+        }
+      },
+      {
+        "pageid": 8019,
+        "ns": 0,
+        "title": "선린인터넷고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-07-17T06:35:57Z",
+        "lastrevid": 41723706,
+        "length": 4036,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EC%84%A0%EB%A6%B0%EC%9D%B8%ED%84%B0%EB%84%B7%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EC%84%A0%EB%A6%B0%EC%9D%B8%ED%84%B0%EB%84%B7%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EC%84%A0%EB%A6%B0%EC%9D%B8%ED%84%B0%EB%84%B7%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "kartographer_frames": "1",
+          "wikibase_item": "Q624799"
+        }
+      },
+      {
+        "pageid": 62004,
+        "ns": 0,
+        "title": "인창고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-21T04:19:11Z",
+        "lastrevid": 41235111,
+        "length": 360,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B0%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EC%9D%B8%EC%B0%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B0%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "disambiguation": "",
+          "wikibase_item": "Q16188716"
+        }
+      },
+      {
+        "pageid": 112035,
+        "ns": 0,
+        "title": "광주제일고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T23:14:05Z",
+        "lastrevid": 42415394,
+        "length": 12948,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EC%A0%9C%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EA%B4%91%EC%A3%BC%EC%A0%9C%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EC%A0%9C%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "광주일고.jpg",
+          "wikibase_item": "Q12585173"
+        }
+      },
+      {
+        "pageid": 117554,
+        "ns": 0,
+        "title": "광주동성고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T23:14:05Z",
+        "lastrevid": 42683299,
+        "length": 6242,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EB%8F%99%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EA%B4%91%EC%A3%BC%EB%8F%99%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EB%8F%99%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q12585126"
+        }
+      },
+      {
+        "pageid": 117555,
+        "ns": 0,
+        "title": "광주상업고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-21T04:19:12Z",
+        "lastrevid": 33900163,
+        "length": 353,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EC%83%81%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EA%B4%91%EC%A3%BC%EC%83%81%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EC%83%81%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "disambiguation": "",
+          "wikibase_item": "Q12585138"
+        }
+      },
+      {
+        "pageid": 151557,
+        "ns": 0,
+        "title": "북일고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T08:27:14Z",
+        "lastrevid": 40579667,
+        "length": 3538,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EB%B6%81%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Bugil_Academy.jpg",
+          "wikibase_item": "Q12599103"
+        }
+      },
+      {
+        "pageid": 192983,
+        "ns": 0,
+        "title": "군산상일고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T23:14:05Z",
+        "lastrevid": 41926721,
+        "length": 6966,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EA%B5%B0%EC%82%B0%EC%83%81%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EA%B5%B0%EC%82%B0%EC%83%81%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EA%B5%B0%EC%82%B0%EC%83%81%EC%9D%BC%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q12585966"
+        }
+      },
+      {
+        "pageid": 218033,
+        "ns": 0,
+        "title": "대구상원고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T08:27:14Z",
+        "lastrevid": 41425033,
+        "length": 3757,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EB%8C%80%EA%B5%AC%EC%83%81%EC%9B%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EB%8C%80%EA%B5%AC%EC%83%81%EC%9B%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EB%8C%80%EA%B5%AC%EC%83%81%EC%9B%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q12591314"
+        }
+      },
+      {
+        "pageid": 294105,
+        "ns": 0,
+        "title": "포항제철고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T23:14:05Z",
+        "lastrevid": 42358458,
+        "length": 4588,
+        "fullurl": "https://ko.wikipedia.org/wiki/%ED%8F%AC%ED%95%AD%EC%A0%9C%EC%B2%A0%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%ED%8F%AC%ED%95%AD%EC%A0%9C%EC%B2%A0%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%ED%8F%AC%ED%95%AD%EC%A0%9C%EC%B2%A0%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Pocheol_High_School.jpg",
+          "wikibase_item": "Q16098591"
+        }
+      },
+      {
+        "pageid": 298387,
+        "ns": 0,
+        "title": "동성고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-21T04:19:13Z",
+        "lastrevid": 34470797,
+        "length": 494,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EB%8F%99%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "disambiguation": "",
+          "wikibase_item": "Q16075148"
+        }
+      },
+      {
+        "pageid": 298391,
+        "ns": 0,
+        "title": "마산용마고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T08:27:14Z",
+        "lastrevid": 40511170,
+        "length": 6235,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%82%B0%EC%9A%A9%EB%A7%88%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EB%A7%88%EC%82%B0%EC%9A%A9%EB%A7%88%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%82%B0%EC%9A%A9%EB%A7%88%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "kartographer_frames": "1",
+          "wikibase_item": "Q12594584"
+        }
+      },
+      {
+        "pageid": 326313,
+        "ns": 0,
+        "title": "포항제철공업고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-03T07:13:36Z",
+        "lastrevid": 42365370,
+        "length": 5266,
+        "fullurl": "https://ko.wikipedia.org/wiki/%ED%8F%AC%ED%95%AD%EC%A0%9C%EC%B2%A0%EA%B3%B5%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%ED%8F%AC%ED%95%AD%EC%A0%9C%EC%B2%A0%EA%B3%B5%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%ED%8F%AC%ED%95%AD%EC%A0%9C%EC%B2%A0%EA%B3%B5%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q12621984"
+        }
+      },
+      {
+        "pageid": 330249,
+        "ns": 0,
+        "title": "인창고등학교 (경기)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T08:27:17Z",
+        "lastrevid": 41725649,
+        "length": 3743,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B0%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90_(%EA%B2%BD%EA%B8%B0)",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EC%9D%B8%EC%B0%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90_(%EA%B2%BD%EA%B8%B0)&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B0%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90_(%EA%B2%BD%EA%B8%B0)",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q12613439"
+        }
+      },
+      {
+        "pageid": 330258,
+        "ns": 0,
+        "title": "부경고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T08:27:14Z",
+        "lastrevid": 41723185,
+        "length": 4215,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EB%B6%80%EA%B2%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EB%B6%80%EA%B2%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EB%B6%80%EA%B2%BD%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q12598666"
+        }
+      },
+      {
+        "pageid": 406047,
+        "ns": 0,
+        "title": "개성고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T08:27:14Z",
+        "lastrevid": 41728392,
+        "length": 6260,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EA%B0%9C%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EC%84%B1%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "kartographer_frames": "1",
+          "page_image_free": "20241010_071309gaesunghighschool.jpg",
+          "wikibase_item": "Q12583239"
+        }
+      },
+      {
+        "pageid": 465059,
+        "ns": 0,
+        "title": "상원고등학교",
+        "contentmodel": "wikitext",
+        "pagelanguage": "ko",
+        "pagelanguagehtmlcode": "ko",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-03T06:52:54Z",
+        "lastrevid": 41723560,
+        "length": 2751,
+        "fullurl": "https://ko.wikipedia.org/wiki/%EC%83%81%EC%9B%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "editurl": "https://ko.wikipedia.org/w/index.php?title=%EC%83%81%EC%9B%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&action=edit",
+        "canonicalurl": "https://ko.wikipedia.org/wiki/%EC%83%81%EC%9B%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90",
+        "pageprops": {
+          "page_image_free": "Replace_this_image_school-ko.svg",
+          "wikibase_item": "Q399979"
+        }
+      }
+    ]
+  }
+}

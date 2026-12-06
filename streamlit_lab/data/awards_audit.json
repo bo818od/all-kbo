@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "awards": 523,
+  "primary_source_rows_verified": 522,
+  "rookie_awards": 43,
+  "rookie_years": [
+    1983,
+    2025
+  ],
+  "aggregate_table_ends": {
+    "MVP": 2025,
+    "신인상": 2024,
+    "골든글러브": 2025
+  },
+  "supplemented_rookie_2025": "KBO-52001 안현민 KT",
+  "unmatched_excluded": [
+    {
+      "name": "이병규",
+      "season": "2013",
+      "award": "골든글러브"
+    },
+    {
+      "name": "밴 헤켄",
+      "season": "2014",
+      "award": "골든글러브"
+    }
+  ],
+  "2026": "수상자 원문 미확인 - 추정하지 않음",
+  "errors": []
+}

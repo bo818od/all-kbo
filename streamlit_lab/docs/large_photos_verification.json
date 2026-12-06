@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "team_marks": 10,
+  "hero_play_opens_bingo": true,
+  "photo_cells": 3,
+  "photos_fill_cell": true,
+  "name_font_px": 14,
+  "scroll_checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "before": 225,
+      "after": 225,
+      "outer_page_preserved": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": 1130,
+      "after": 1130,
+      "outer_page_preserved": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": 1130,
+      "after": 1130,
+      "outer_page_preserved": true
+    }
+  ],
+  "console_errors": [],
+  "full_tests": 147,
+  "full_test_seconds": 70.84,
+  "team_mark_size_desktop_px": 44,
+  "team_mark_size_mobile_px": 30
+}

@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "conditions": [
+    "통산 50 타점 이상",
+    "두산 소속 경험",
+    "통산 500 이닝 이상",
+    "동산고등학교 출신",
+    "KIA 소속 경험",
+    "올스타 선정·참여 7회 이상"
+  ],
+  "trait": {
+    "id": "trait:high_school:동산고등학교",
+    "kind": "trait",
+    "attribute": "high_school",
+    "value": "동산고등학교",
+    "family": "trait:high_school",
+    "label": "동산고등학교 출신"
+  },
+  "wrong_attempts": 15,
+  "score_after_wrong_attempts": -150,
+  "valid_answer_after_15_mistakes": "KBO-67304",
+  "remaining_attempts_control_absent": true,
+  "minimum_candidates": 3,
+  "mobile_overflow": false,
+  "console_errors": []
+}

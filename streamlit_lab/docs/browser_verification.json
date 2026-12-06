@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "team_rank_home": true,
+  "team_click_sorted_roster": true,
+  "career_award_detail": true,
+  "brand_home_resets_filters": true,
+  "top_navigation_preserves_grid": true,
+  "hard_actual_grid_complete": 9,
+  "photos_inside_grid_buttons": 6,
+  "strikeout_near_last_clicked_ball": true,
+  "last_ball": {
+    "x": 950.296875,
+    "y": 446.75,
+    "width": 67.890625,
+    "height": 56
+  },
+  "callout": {
+    "x": 894,
+    "y": 444,
+    "width": 283.953125,
+    "height": 62
+  },
+  "mobile_no_horizontal_overflow": true,
+  "console_errors": [],
+  "baseball_calls": [
+    "BALL · STRIKE 0/3",
+    "BALL · STRIKE 0/3",
+    "STRIKE · STRIKE 1/3",
+    "STRIKE · STRIKE 2/3",
+    "StrikeOut · STRIKE 0/3"
+  ],
+  "data_hash": "46316f039d17ea8b2864bf0a4c353e96503695ca1735f473a6977a8f2d8805c6",
+  "mobile_strikeout_within_viewport": true,
+  "mobile_strikeout_rect": {
+    "x": 114.8125,
+    "y": 484,
+    "width": 275.1875,
+    "height": 88
+  },
+  "mobile_test_ball_center": {
+    "x": 344,
+    "y": 528
+  }
+}

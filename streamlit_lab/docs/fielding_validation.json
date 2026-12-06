@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "source": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
+  "years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "pages": 645,
+  "rows": 18896,
+  "source_players": 2603,
+  "classified_players": 2274,
+  "position_counts": {
+    "내야수": 495,
+    "투수": 1229,
+    "포수": 141,
+    "외야수": 409
+  },
+  "exclusions": {
+    "포지션별 수비 출장 수 미확인": 1023,
+    "통산 활동 기간의 수비 수집 범위 부족": 329
+  },
+  "identical_page_duplicates_not_summed": 8,
+  "csv_sha256": "fb2e9816a9e09f14719f5f1ce3f983d897db504a1a6f24b7b3f2350d7d12f1fd"
+}
