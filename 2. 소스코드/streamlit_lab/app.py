@@ -6,7 +6,7 @@ import math
 import streamlit as st
 from kbo.config import Settings, get_model
 from kbo.data import PlayerRepository, fingerprint,repository_fingerprint, HITTER_STATS, PITCHER_STATS
-from kbo.catalog import find_players, season_records, ProfileRepository, MatchupRepository, team_order, player_debut_label
+from kbo.catalog import find_players, folded, season_records, ProfileRepository, MatchupRepository, team_order, player_debut_label
 from kbo.ui import apply_theme, esc, tile, condition_label, portrait, bingo_player_label
 from kbo.grid import load_cache, generate_grid, GridGame, CACHE_VERSION, DIFFICULTY_MIN_CANDIDATES, DIFFICULTY_MAX_CANDIDATES, candidate_range_label
 from kbo.citations import cited_sources
@@ -448,12 +448,16 @@ def render_bingo(repo,settings):
             query=st.text_input('정답 선수 검색',placeholder='선수 이름 입력',key='bingo_search_'+active)
             if query.strip():
                 matches=find_players(repo,query)
+                normalized_query=folded(query)
+                exact=[player for player in matches if folded(player['name'])==normalized_query]
+                partial=[player for player in matches if folded(player['name'])!=normalized_query]
+                visible=exact+partial[:max(0,6-len(exact))]
                 if not matches:
                     st.caption('일치하는 선수가 없습니다.')
-                for player in matches[:6]:
+                for player in visible:
                     st.button(f"{player['name']} · {player_debut_label(repo,player['player_id'])} · {player['team']} · {player['position']}",key='guess_'+player['player_id'],width='stretch',
                               on_click=submit_bingo_answer,args=(repo,i,j,player['player_id']))
-                if len(matches)>6:
+                if len(matches)>len(visible):
                     st.caption('이름을 더 입력해 결과를 좁혀 주세요.')
                 if matches:st.caption('데뷔연도가 미확인인 선수는 확보한 시즌 중 가장 이른 연도를 ‘첫 기록’으로 표시합니다.')
             st.button('전체 후보 힌트 (-10점)',key='hint_'+active,on_click=show_bingo_hint,args=(repo,i,j))

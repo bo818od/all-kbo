@@ -58,6 +58,15 @@ def test_production_bingo_loads_and_accepts_actual_answer():
     assert not at.exception
 
 
+def test_bingo_search_keeps_exact_name_visible_before_partial_matches():
+    at=AppTest.from_file(str(APP),default_timeout=30).run()
+    by_key(at.button,'cell_0_0').click().run()
+    by_key(at.text_input,'bingo_search_0,0').set_value('정훈').run()
+    guesses=[button for button in at.button if (button.key or '').startswith('guess_')]
+    assert guesses[0].key=='guess_KBO-60523'
+    assert not at.exception
+
+
 def test_bingo_solved_name_remains_clickable_and_opens_photo(tmp_path):
     # 공개 보관본은 자동으로 앱에 넣지 않습니다. 이 화면 테스트에서만 명시적으로 주입합니다.
     script=f'''import streamlit as st
