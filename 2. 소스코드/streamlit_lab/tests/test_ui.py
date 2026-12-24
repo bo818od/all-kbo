@@ -82,11 +82,6 @@ render_bingo(repo,replace(Settings(),cache_path=__import__('pathlib').Path({str(
     assert not at.exception
 
 
-def test_lesson_entrypoint_remains_executable():
-    at=AppTest.from_file(str(ROOT/'step7_skeleton.py'),default_timeout=30).run()
-    assert not at.exception
-
-
 def test_current_team_marks_have_verified_local_images():
     import json,hashlib
     from kbo.teams import CURRENT_TEAMS

@@ -1,0 +1,2 @@
+tests/fixtures/players_sample.csv -text
+data/** -text
