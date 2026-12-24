@@ -1,3 +1,4 @@
 streamlit_lab/tests/fixtures/players_sample.csv -text
 streamlit_lab/data/players.csv text eol=lf
 streamlit_lab/data/official_pages/*.html binary
+*.pdf binary
